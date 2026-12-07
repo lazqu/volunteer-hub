@@ -1,5 +1,5 @@
 window.STATIC_1365_DATA = {
-  "updatedAt": "2026-12-07 11:31:46",
+  "updatedAt": "2026-12-08 00:13:30",
   "totalCount": 9166,
   "items": [
     {
@@ -88073,7 +88073,7 @@ window.STATIC_1365_DATA = {
       "fxnum": "07041645578",
       "grpPosblAt": "N",
       "gugunCd": "3190000",
-      "mnnstNm": "제1호시립서울형키즈카페",
+      "mnnstNm": "서울형 키즈카페 시립1호점 및 분소",
       "nanmmbyNm": "서울형 키즈카페 시립1호점 및 분소",
       "nanmmbyNmAdmn": "전지현",
       "noticeBgnde": "20260925",
