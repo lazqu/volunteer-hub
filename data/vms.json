@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T11:20:20.575534+09:00",
-  "totalCount": 4756,
+  "updatedAt": "2026-12-17T20:33:09.196054+09:00",
+  "totalCount": 4773,
   "query": {
     "areas": [
       "0101",
@@ -308,6 +308,28 @@
       "statusName": "모집중",
       "teenager": "N",
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=502158"
+    },
+    {
+      "seq": "527401",
+      "title": "사당어르신종합복지관 사회교육프로그램 상반기 접수 업무보조 봉사자 모집",
+      "centName": "사당어르신종합복지관",
+      "reqName": "사당어르신종합복지관",
+      "centCode": "11000908",
+      "reqCode": "11000001",
+      "areaName": "서울",
+      "place": "6층 강당",
+      "reqCnt": "11",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "각종행사보조(캠페인,바자회 등)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527401",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
     },
     {
       "seq": "525350",
@@ -651,9 +673,9 @@
       "description": "강북노인종합복지관에서는 \"스마트 체험존(스마트폰 활용 교육)\" 자원봉사자를 모집합니다.\n1. 모집대상 : 학생, 성인 누구나\n2. 모집인원 : 총 4명\n3. 활동일시 : 1월~ 12월(매주 월) / 10:00~15:00\n- 매주 월요일 진행되며 1개월 이상자! 가능함.\n- 오전 10:00~12:30 / 오후 12:30~15:00 (오전, 오후 중 택 1 가능)\n※10:00~15:00 활동 시 중식제공!\n4. 활동내용 : 어르신 1:1 스마트폰 및 키오스크, pc 사용법 안내 등, 평소 어르신의 궁금사항 질문 답변\n5. 비고 : 일 4시간 이상 참여시 중식 제공/오전, 오후 나눠서 할 경우 중식제공 불가\n관련 문의시 언제든 연락주세요~!\n문의 : 강북노인종합복지관 이명경 사회복지사 (☎02-999-9179)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 강북구",
       "detailCheckedAt": "2026-12-05T03:12:07.782765+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526628",
@@ -812,7 +834,7 @@
       "areaName": "서울",
       "place": "서울 노원구 상계동 일대",
       "reqCnt": "30",
-      "partCnt": "50",
+      "partCnt": "51",
       "regDate": "2026-12-04",
       "actTypeName": "기타봉사",
       "termType": "2",
@@ -833,6 +855,28 @@
       "listingChanged": true,
       "activityMajorCode": "99",
       "activityMajorSource": "official"
+    },
+    {
+      "seq": "527394",
+      "title": "[행복정신건강센터] 금요일 오전 인지활동 또는 여가활동 자원봉사자 모집",
+      "centName": "행복정신건강센터",
+      "reqName": "행복정신건강센터 ",
+      "centCode": "10000799",
+      "reqCode": "11000001",
+      "areaName": "서울",
+      "place": "행복정신건강센터",
+      "reqCnt": "1",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "여가선용(각종 취미활동 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527394",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
     },
     {
       "seq": "527312",
@@ -1049,7 +1093,7 @@
       "reqCode": "18000004",
       "areaName": "서울",
       "place": "무악센터 경로식당",
-      "reqCnt": "3",
+      "reqCnt": "5",
       "partCnt": "0",
       "regDate": "2026-04-09",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
@@ -1134,6 +1178,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527370",
+      "title": "[푸르메 넥슨어린이재활병원] 정신건강의학과 학교준비반 그룹치료 자원봉사자 모집(매주 화)",
+      "centName": "푸르메재단 넥슨어린이재활병원",
+      "reqName": "푸르메재단 넥슨어린이재활병원",
+      "centCode": "16000379",
+      "reqCode": "16000001",
+      "areaName": "서울",
+      "place": "푸르메재단 넥슨어린이재활병원",
+      "reqCnt": "2",
+      "partCnt": "3",
+      "regDate": "2026-12-17",
+      "actTypeName": "업무보조",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527370",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527237",
       "title": "★경로식당 자원봉사자 모집★(하루도 가능합니다!!)",
       "centName": "서대문노인종합복지관",
@@ -1172,6 +1238,50 @@
       "statusName": "모집중",
       "teenager": "N",
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527083"
+    },
+    {
+      "seq": "527383",
+      "title": "마포구4호점 우리동네키움센터 초등돌봄 봉사 (평일 오후)",
+      "centName": "(사)행복창조 마포구4호점우리동네키움센터 마을연계",
+      "reqName": "마포구4호점 우리동네키움센터",
+      "centCode": "22000734",
+      "reqCode": "23000001",
+      "areaName": "서울",
+      "place": "마포구4호점 우리동네키움센터",
+      "reqCnt": "10",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527383",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
+      "seq": "527382",
+      "title": "마포구4호점 우리동네키움센터 초등돌봄 봉사 (평일 오전)",
+      "centName": "(사)행복창조 마포구4호점우리동네키움센터 마을연계",
+      "reqName": "마포구4호점 우리동네키움센터",
+      "centCode": "22000734",
+      "reqCode": "23000001",
+      "areaName": "서울",
+      "place": "마포구4호점 우리동네키움센터",
+      "reqCnt": "10",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527382",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
     },
     {
       "seq": "527363",
@@ -1575,6 +1685,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527371",
+      "title": "[교육봉사] 대학생 학습멘토링 자원봉사자 모집",
+      "centName": "주원지역아동센터",
+      "reqName": "주원지역아동센터",
+      "centCode": "21000482",
+      "reqCode": "21000001",
+      "areaName": "서울",
+      "place": "주원지역아동센터",
+      "reqCnt": "3",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "교육지원(학습지도 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527371",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527318",
       "title": "[성가복지병원] 토요일 오후 외래 진료 안내 봉사자 모십",
       "centName": "사회복지법인 성가소비녀회 성가복지병원",
@@ -1606,7 +1738,7 @@
       "areaName": "서울",
       "place": "홍익병원 별관 검진센터",
       "reqCnt": "7",
-      "partCnt": "0",
+      "partCnt": "2",
       "regDate": "2026-12-15",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -1690,7 +1822,7 @@
       "areaName": "서울",
       "place": "원내 및 이동진료 기관",
       "reqCnt": "0",
-      "partCnt": "7",
+      "partCnt": "8",
       "regDate": "2026-12-16",
       "actTypeName": "업무보조",
       "termType": "1",
@@ -2084,9 +2216,9 @@
       "description": "2027년 노들아이존 자원봉사자 모집공고\n노들아이존은 사회복지법인 상금이 운영하는 서울시 아동청소년 정신건강지원시설로 발달장애(자폐, 지적장애 등)를 가진 아동에 대한 전문적이고 다각적인 치료 서비스를 통해,\n아동의 가정 및 학교생활 적응을 지원하는 기관입니다.\n노들아이존 자원봉사 모집에 대한 많은 관심과 참여를 부탁 드립니다.\n노들아이존에서 함께 할 자원봉사자를 모집합니다.\n1) 근무조건\n- 활동 기간 : 2027년 1월 ~ 2027년 12월 (1년을 기준으로 진행합니다)\n- 시간: 주 1회, 14시 ~ 18시\n- 활동 전 오리엔테이션 진행 예정\n- 4월과 9월 기관이 참여하는 주말 행사 중 1번은 필수 참석이 가능한 분\n2) 자원봉사자 활동 내용\n- 대기실 및 치료실 관리, 대기실 아동 관리, 치료프로그램 지원, 센터 행사 지원, 기관 내 업무 보조 등\n3) 혜택\n공통\n- 노들아이존 자원봉사자 수료증 발급 (출석률 80% 이상 시)\n- 내부 사례회의 및 교육 참석 기회 제공\n선택\n- 발달재활서비스 제공인력 자격증 취득을 위한 실습 시간 인정, 놀이심리재활 관찰실습 및 개별임상실습 시간 인정, 산업인력공단 임상심리사 실습 시간 인정\n- 자원봉사 시간 인정(VMS) (실습시간과 VMS 중 택 1)\n4) 지원 요건\n- 아동학, 심리학, 사회복지학, 작업치료학, 교육학 등 관련 전공 재학생 및 졸업생\n- 아동 치료, 아동 복지에 관심이 있는 학사 및 석사 재학생\n5) 지원 방법\n- 모집기한: 2026년 11월 30일 ~ 12월 10일까지 기간 내 이메일(ndaizone@daum.net) 접수\n- 제출 서류: 홈페이지(http://ndaizone.org/) 공지사항 내 [노들아이존_자원봉사자 활동 신청서](첨부서식)\n- 진행절차: 서류접수 후 면접 진행(면접 일시는 개별 통보함)\n※ 문의: 02-3280-1275 (자원봉사자 담당자: 김희진)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 동작구",
       "detailCheckedAt": "2026-12-05T03:12:16.265444+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526145",
@@ -2160,7 +2292,7 @@
       "areaName": "서울",
       "place": "가정방문/복지관 등",
       "reqCnt": "2",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-11-26",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "2",
@@ -2178,9 +2310,9 @@
       "activityPeriodRaw": "2027-01-01 ~ 2027-12-31",
       "recruitmentPeriodRaw": "2026-11-26 ~ 2027-02-28",
       "detailRegion": "[서울] 서울특별시 은평구",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526003",
@@ -2644,6 +2776,28 @@
       "activityMajorSource": "mapping"
     },
     {
+      "seq": "527384",
+      "title": "12/28(월)자원봉사 모집합니다 -- 물품하차",
+      "centName": "한국새생명복지재단",
+      "reqName": "한국새생명복지재단",
+      "centCode": "11000911",
+      "reqCode": "11000001",
+      "areaName": "서울",
+      "place": "한국새생명복지재단",
+      "reqCnt": "10",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527384",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527317",
       "title": "[우리동네키움센터 성북8호점] 대학(원)생 멘토모집(동계방학기간)",
       "centName": "우리동네키움센터 성북8호점",
@@ -2653,7 +2807,7 @@
       "areaName": "서울",
       "place": "우리동네키움센터성북8호점",
       "reqCnt": "3",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-16",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "1",
@@ -2793,7 +2947,7 @@
       "areaName": "서울",
       "place": "목자지역아동센터",
       "reqCnt": "6",
-      "partCnt": "4",
+      "partCnt": "5",
       "regDate": "2026-12-02",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "1",
@@ -2811,9 +2965,9 @@
       "description": "초등,중등 교과학습지도 및 프로그램 활동 보조\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 성북구",
       "detailCheckedAt": "2026-12-05T03:12:19.802520+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526385",
@@ -3088,7 +3242,7 @@
       "areaName": "서울",
       "place": "유린원광종합사회복지관",
       "reqCnt": "3",
-      "partCnt": "0",
+      "partCnt": "2",
       "regDate": "2026-12-16",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -3219,6 +3373,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527380",
+      "title": "[푸르메재단 넥슨어린이재활병원] 공연봉사(하프온 앙상블 단원)",
+      "centName": "푸르메재단 넥슨어린이재활병원",
+      "reqName": "푸르메재단 넥슨어린이재활병원",
+      "centCode": "16000379",
+      "reqCode": "16000001",
+      "areaName": "서울",
+      "place": "푸르메재단 넥슨어린이재활병원",
+      "reqCnt": "0",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "정서지원(말벗,안부전화,상담 등)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "Y",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527380",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527347",
       "title": "[구세군]  문화비축기지에서 함께하는 패션쇼 운영보조",
       "centName": "구세군자선냄비",
@@ -3250,7 +3426,7 @@
       "areaName": "서울",
       "place": "함께일하는재단 사무실",
       "reqCnt": "2",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-12-16",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -3473,7 +3649,7 @@
       "areaName": "서울",
       "place": "종로노인종합복지관 본관",
       "reqCnt": "2",
-      "partCnt": "0",
+      "partCnt": "2",
       "regDate": "2026-12-17",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -3505,28 +3681,6 @@
       "teenager": "N",
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527341",
       "activityMajorCode": "99",
-      "activityMajorSource": "mapping"
-    },
-    {
-      "seq": "527338",
-      "title": "[중랑노인종합복지관] ★12/22(화) 도서라벨지 부착 및 업무보조 봉사자 모집",
-      "centName": "시립중랑노인종합복지관",
-      "reqName": "시립중랑노인종합복지관",
-      "centCode": "08000758",
-      "reqCode": "19000001",
-      "areaName": "서울",
-      "place": "복지관",
-      "reqCnt": "1",
-      "partCnt": "0",
-      "regDate": "2026-12-16",
-      "actTypeName": "업무보조",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527338",
-      "activityMajorCode": "01",
       "activityMajorSource": "mapping"
     },
     {
@@ -3711,7 +3865,7 @@
       "areaName": "서울",
       "place": "서울시 양천구 중앙로14나길 33",
       "reqCnt": "5",
-      "partCnt": "1",
+      "partCnt": "0",
       "regDate": "2026-12-07",
       "actTypeName": "기타봉사",
       "termType": "2",
@@ -3764,7 +3918,7 @@
       "areaName": "서울",
       "place": "푸르메재단 넥슨어린이재활병원 1층",
       "reqCnt": "8",
-      "partCnt": "28",
+      "partCnt": "29",
       "regDate": "2026-11-24",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -3975,8 +4129,30 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527372",
+      "title": "[면목종합사회복지관] 수능 국어 멘토링 봉사자 모집",
+      "centName": "면목종합사회복지관",
+      "reqName": "사례관리사업",
+      "centCode": "07000421",
+      "reqCode": "11000009",
+      "areaName": "서울",
+      "place": "면목종합사회복지관",
+      "reqCnt": "1",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "교육지원(학습지도 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527372",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527354",
-      "title": "[서울시립마포노인종합복지관]",
+      "title": "[서울시립마포노인종합복지관] 노인일자리 역량활용사업 면접 지원",
       "centName": "시립마포노인종합복지관",
       "reqName": "시립마포노인종합복지관",
       "centCode": "04000873",
@@ -4028,7 +4204,7 @@
       "areaName": "서울",
       "place": "시립노원노인종합복지관",
       "reqCnt": "10",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-16",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -4136,7 +4312,7 @@
       "areaName": "서울",
       "place": "동작노인종합복지관 2층 누리실",
       "reqCnt": "10",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-12-10",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -4462,9 +4638,9 @@
       "description": "안녕하세요. 중계종합사회복지관입니다.\n우리 복지관에서는 지역 내 어르신들의 건강하고 안정적인 식생활을 지원하기 위해 경로식당을 운영하고 있습니다.\n연말·연초 봉사인력 공백에 따라 어르신들에게 따뜻한 식사를 제공할 수 있도록 함께해 주실 자원봉사자를 모집합니다.\n■ 활동 기간\n2026. 12. 21.(월) ~ 2027. 1. 12.(화)\n평일 총 15일(주말 및 공휴일 제외)\n■ 활동 시간\n오전: 09:00~13:00\n오후: 13:00~17:00\n활동 일정 및 시간 조정 가능(사전 협의)\n■ 활동 내용\n식사 준비 보조 및 배식 지원\n식탁 정리, 설거지 및 주방 정리 등\n■ 활동 장소\n중계종합사회복지관 경로식당\n■ 참여 안내\n개인 및 단체 참여 가능\n하루 또는 정기적인 참여 가능\nVMS 자원봉사 활동시간 인증\n■ 신청 및 문의\nVMS 신청 또는 유선 문의\n서비스제공사업팀 임수민 사회복지사\n02-952-0333\n여러분의 소중한 시간이 어르신들의 따뜻한 한 끼를 이어가는 힘이 됩니다. 많은 관심과 참여 부탁드립니다.\n감사합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 노원구",
       "detailCheckedAt": "2026-12-05T03:12:37.419281+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526219",
@@ -4539,7 +4715,7 @@
       "areaName": "서울",
       "place": "아이플러스키움센터",
       "reqCnt": "5",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-16",
       "actTypeName": "기타(지역사회봉사)",
       "termType": "2",
@@ -4560,8 +4736,8 @@
       "reqCode": "26000002",
       "areaName": "서울",
       "place": "시립마포거점형키움센터 및 키즈카페",
-      "reqCnt": "5",
-      "partCnt": "3",
+      "reqCnt": "8",
+      "partCnt": "4",
       "regDate": "2026-12-16",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -4583,7 +4759,7 @@
       "areaName": "서울",
       "place": "가락종합사회복지관",
       "reqCnt": "4",
-      "partCnt": "3",
+      "partCnt": "4",
       "regDate": "2026-12-11",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -4689,8 +4865,8 @@
       "reqCode": "08000001",
       "areaName": "서울",
       "place": "명지전문대",
-      "reqCnt": "30",
-      "partCnt": "29",
+      "reqCnt": "40",
+      "partCnt": "31",
       "regDate": "2026-11-11",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -4722,7 +4898,7 @@
       "areaName": "서울",
       "place": "우리마포복지관",
       "reqCnt": "4",
-      "partCnt": "1",
+      "partCnt": "3",
       "regDate": "2026-12-16",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -4766,7 +4942,7 @@
       "areaName": "서울",
       "place": "청운보육원",
       "reqCnt": "5",
-      "partCnt": "1",
+      "partCnt": "3",
       "regDate": "2026-12-15",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -4937,6 +5113,70 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527404",
+      "title": "★봉사자 모집/시간 및 일정조율 가능/간단 업무보조★",
+      "centName": "구립 수락노인종합복지관",
+      "reqName": "구립 수락노인종합복지관",
+      "centCode": "23000579",
+      "reqCode": "23000001",
+      "areaName": "서울",
+      "place": "구립 수락노인종합복지관",
+      "reqCnt": "5",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "업무보조",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527404",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
+      "seq": "527400",
+      "title": "[서울청각장애인학습지원센터] 12-6 청소년 영어 교육 봉사",
+      "centName": "시립서대문농아인복지관",
+      "reqName": "시립서대문농아인복지관 부설 서울청각장애인학습지원센터",
+      "centCode": "08000747",
+      "reqCode": "18000001",
+      "areaName": "서울",
+      "place": "광화문 인근 스터디카페",
+      "reqCnt": "1",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "교육지원(학습지도 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527400",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
+      "seq": "527389",
+      "title": "[신정종합사회복지관] 어르신 안부묻기 사업 &#39;봄이왔어요&#39; 봉사자 모집",
+      "centName": "신정종합사회복지관",
+      "reqName": "지역돌봄팀",
+      "centCode": "07001233",
+      "reqCode": "26000002",
+      "areaName": "서울",
+      "place": "양천구 내 어르신 가정",
+      "reqCnt": "10",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527389"
+    },
+    {
       "seq": "527361",
       "title": "[서울북부노인보호전문기관] 경로당 홍보 보조지원 자원봉사자 모집",
       "centName": "서울특별시북부노인보호전문기관",
@@ -4945,8 +5185,8 @@
       "reqCode": "11000001",
       "areaName": "서울",
       "place": "도봉구, 강북구",
-      "reqCnt": "3",
-      "partCnt": "0",
+      "reqCnt": "4",
+      "partCnt": "1",
       "regDate": "2026-12-17",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -4968,7 +5208,7 @@
       "areaName": "서울",
       "place": "석관실버복지센터(비대면)",
       "reqCnt": "10",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-17",
       "actTypeName": "전문상담",
       "termType": "2",
@@ -5012,7 +5252,7 @@
       "areaName": "서울",
       "place": "마곡어르신복지관 3층 사무실",
       "reqCnt": "5",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-16",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -5087,28 +5327,6 @@
       "statusName": "모집중",
       "teenager": "N",
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527235",
-      "activityMajorCode": "01",
-      "activityMajorSource": "mapping"
-    },
-    {
-      "seq": "527212",
-      "title": "신월복지관 지역사회 욕구조사 데이터 입력 봉사활동",
-      "centName": "신월종합사회복지관",
-      "reqName": "신월종합사회복지관",
-      "centCode": "10001570",
-      "reqCode": "10000001",
-      "areaName": "서울",
-      "place": "신월복지관",
-      "reqCnt": "1",
-      "partCnt": "1",
-      "regDate": "2026-12-15",
-      "actTypeName": "업무보조",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527212",
       "activityMajorCode": "01",
       "activityMajorSource": "mapping"
     },
@@ -5640,28 +5858,6 @@
       "statusName": "모집중",
       "teenager": "N",
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=526951",
-      "activityMajorCode": "01",
-      "activityMajorSource": "mapping"
-    },
-    {
-      "seq": "526875",
-      "title": "[에덴장애인종합복지관] 전시회 자원봉사자 모집",
-      "centName": "에덴장애인종합복지관",
-      "reqName": "에덴장애인종합복지관",
-      "centCode": "05001764",
-      "reqCode": "06000001",
-      "areaName": "서울",
-      "place": "갤러리 구루지(구로구민회관 1층)",
-      "reqCnt": "4",
-      "partCnt": "0",
-      "regDate": "2026-12-08",
-      "actTypeName": "각종행사보조(캠페인,바자회 등)",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=526875",
       "activityMajorCode": "01",
       "activityMajorSource": "mapping"
     },
@@ -6217,9 +6413,9 @@
       "activityPeriodRaw": "2026-12-14 ~ 2027-02-26",
       "recruitmentPeriodRaw": "2026-11-26 ~ 2026-12-04",
       "detailRegion": "[서울] 서울특별시 용산구",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526019",
@@ -6926,7 +7122,7 @@
       "areaName": "서울",
       "place": "서울적십자병원",
       "reqCnt": "0",
-      "partCnt": "9",
+      "partCnt": "10",
       "regDate": "2026-12-08",
       "actTypeName": "기타(시설봉사)",
       "termType": "1",
@@ -7389,9 +7585,9 @@
       "description": "# 사근노인복지관 분관 사근스마트헬스케어센터 자원봉사 모집\n- 활동일정\n1. 2026. 12. 7.(월) ~ 2026. 12. 11.(금) , 09:00~12:00 / 13:00~18:00 (오전 및 오후 시간조율)\n2. 2026. 12. 14.(월) ~ 2026. 12. 18.(금) , 09:00~12:00 / 13:00~18:00 (오전 및 오후 시간조율)\n- 자원봉사 내용\n1. 기관 내 방문자 이용 응대\n2. 문서작업(단순 엑셀 데이터 입력)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 성동구",
       "detailCheckedAt": "2026-12-05T03:13:44.235029+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526227",
@@ -7748,9 +7944,9 @@
       "description": "서울시 송파구에 있는 구립 문정1동 지역아동센터에서\n사랑과 정성으로 학생들을 만나주실 학습지도 자원봉사 선생님을 모십니다.\n학생들과의 관계 형성 및 원활한 수업 진행을 위해\n6개월 이상 장기간 봉사가 가능하신 분만 지원 부탁드립니다.\n* 대상 학생 : 중학생, 고등학교(1학년~3학년)\n* 교과목 : 수학, 영어\n* 봉사 요일 : O요일\n* 봉사시간 : OO:OO~OO:OO\n(추후 학생과 자원봉사 선생님의 일정에 따라 조율될 수 있음)\n* 봉사시작일 : 자원봉사 신청 접수 후\n지원 전에 반드시 하단의 전화번호로 문의 부탁드리며 모집방법은 다음과 같습니다.\n**전화 문의** → 면접 및 자원봉사 신청서 작성 → 학생 배치 → 봉사 시작\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 송파구",
       "detailCheckedAt": "2026-12-05T03:13:59.296474+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526661",
@@ -8136,7 +8332,7 @@
       "areaName": "서울",
       "place": "협의",
       "reqCnt": "3",
-      "partCnt": "21",
+      "partCnt": "22",
       "regDate": "2026-12-02",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -8561,7 +8757,7 @@
       "areaName": "서울",
       "place": "삼전종합사회복지관",
       "reqCnt": "5",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-01",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "1",
@@ -8580,7 +8776,8 @@
       "detailRegion": "[서울] 서울특별시 송파구",
       "detailCheckedAt": "2026-12-05T03:14:40.395091+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "526372",
@@ -8759,9 +8956,9 @@
       "description": "“커피 한 잔보다 더 따뜻한 시간을 함께 만들어주세요.”\n희망드림카페는 장애인 바리스타가 직접 커피를 내리는 카페입니다.\n모든 바리스타는 일상적인 의사소통이 가능하며, 자연스럽게 함께 일할 수 있는 환경입니다.\n활동내용\n- 주문 접수 및 계산\n- 손님 응대 및 안내\n- 매장 정리 및 환경 관리\n※ 커피 및 음료 제조는 바리스타가 담당합니다.\n활동장소\n- 양재종합사회복지관 1층 희망드림카페\n활동시간 (선택 가능 / 협의 가능)\n- 월/화/수(오전)/목요일\n(그 외 요일은 마감되었습니다.)\n- 종일(09:00~17:30) / 오전(09:00~13:00) / 오후(13:00~17:30)\n※ 원하는 요일·시간 협의 가능\n이런 분께 추천합니다\n- 카페 업무를 보며 봉사하고 싶은 분\n- 사람을 만나는 걸 좋아하는 분\n- 의미 있는 경험을 하고 싶은 분\n비고\n- 훈련생들의 원활한 근무 및 관계 형성을 위해 정기활동이 가능하신 분들을 우선 모집합니다.\n- 봉사활동 실적은 월말에 일괄 입력되므로 빠른 실적 입력이 필요하신 분들은 담당자에게 말씀해주시기 바랍니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 서초구",
       "detailCheckedAt": "2026-12-05T03:14:49.831134+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526291",
@@ -9079,6 +9276,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "525979",
+      "title": "[재단법인 기빙플러스 수서점] 12월 자원봉사자 모집",
+      "centName": "재단법인 기빙플러스",
+      "reqName": "기빙플러스본부",
+      "centCode": "23000018",
+      "reqCode": "23000001",
+      "areaName": "서울",
+      "place": "기빙플러스 수서점",
+      "reqCnt": "0",
+      "partCnt": "1",
+      "regDate": "2026-11-25",
+      "actTypeName": "기타봉사",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=525979",
+      "activityMajorCode": "99",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "525977",
       "title": "[재단법인 기빙플러스 흑석역점] 12월 자원봉사자 모집",
       "centName": "재단법인 기빙플러스",
@@ -9201,9 +9420,9 @@
       "activityPeriodRaw": "2026-12-01 ~ 2027-01-30",
       "recruitmentPeriodRaw": "2026-11-25 ~ 2027-01-29",
       "detailRegion": "[서울] 서울특별시 강북구",
+      "listingChanged": true,
       "activityMajorCode": "04",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525958",
@@ -10313,7 +10532,7 @@
       "areaName": "서울",
       "place": "순천향대학교 서울병원",
       "reqCnt": "6",
-      "partCnt": "3",
+      "partCnt": "4",
       "regDate": "2026-11-27",
       "actTypeName": "업무보조",
       "termType": "1",
@@ -12334,7 +12553,7 @@
       "areaName": "서울",
       "place": "고려대학교 구로병원",
       "reqCnt": "300",
-      "partCnt": "383",
+      "partCnt": "384",
       "regDate": "2023-04-05",
       "actTypeName": "기타봉사",
       "termType": "1",
@@ -12510,7 +12729,7 @@
       "areaName": "서울",
       "place": "도봉중독관리통합지원센터",
       "reqCnt": "10",
-      "partCnt": "3",
+      "partCnt": "4",
       "regDate": "2026-11-10",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -12527,7 +12746,8 @@
       "detailRegion": "[서울] 서울특별시 도봉구",
       "detailCheckedAt": "2026-11-29T23:42:53.533875+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "524862",
@@ -13697,9 +13917,9 @@
       "description": "* 기간 2026. 11. 2.(월) ~2026. 12. 31.(목), 토요일, 공휴일 제외\n* 봉사시간(점심식사 미제공): 13:30~17:30(4시간)\n* 봉사장소: 삼양동종합복지센터 왁자지껄도서관\n* 봉사내용: 왁자지껄도서관 도서 배가 작업\n* 필요/신청인원: 30명\n* 봉사대상: 20세~50세(컴퓨터 사용 가능자)\n- 신청 후, 반드시 전화(02-945-1305) 주세요. / 담당: 김성철 팀장\n- 전화 통화 후 자원봉사활동이 확정됩니다. 꼭 전화주세요.\n- 활동은 주로 도서 배가작업 업무를 진행할 예정입니다.\n- 필요서류는 사전에 요청해주세요.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 강북구",
       "detailCheckedAt": "2026-11-29T23:44:05.441373+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "524071",
@@ -13814,9 +14034,9 @@
       "description": "영등포구발달장애인평생교육센터에서는 발달장애인 학습자 교육 지원 봉사자를 모집하오니 많은 신청 바랍니다.\n1. 기간: 2026 .11 . 2.(월)~2026. 12. 31.(목) 10:00~16:00 (휴게시간 1시간 포함)\n* 활동시간 및 요일 조정 가능\n* VMS 신청 및 담당자와 연락 후 자원봉사 참여 확정\n2. 장소: 영등포구발달장애인평생교육센터(서울시 영등포구 문래북로 105 영등포구어울림센터 5-7층)\n3. 활동내용: 발달장애인 학습자 교육 지원 등\n4. 모집인원: 5명\n성인 발달장애인 학습자분들이 프로그램에 잘 참여할 수 있도록 지원하는 업무입니다. 크게 어렵지 않으니 많은 지원 바랍니다 ^^\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 영등포구",
       "detailCheckedAt": "2026-11-29T23:44:12.882783+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "523237",
@@ -14712,7 +14932,7 @@
       "areaName": "서울",
       "place": "자택",
       "reqCnt": "2",
-      "partCnt": "33",
+      "partCnt": "35",
       "regDate": "2026-10-27",
       "actTypeName": "기타(재가봉사)",
       "termType": "1",
@@ -15211,7 +15431,7 @@
       "areaName": "서울",
       "place": "삼육서울병원 내",
       "reqCnt": "0",
-      "partCnt": "3",
+      "partCnt": "5",
       "regDate": "2026-10-22",
       "actTypeName": "기타(시설봉사)",
       "termType": "1",
@@ -15344,9 +15564,9 @@
       "description": "- 봉사자 유형: 성인(개인), 단체(기업)\n- 필요 인원 : 1일 최대 6명( 전화 조율 가능)\n- 활동 시간 : 오전 09:30-12:00 (주말 및 공휴일 제외)\n- 활동 기간 : 봉사 가능한 일정은 참여자의 사정에 따라\n개별적으로 조율 가능 (하루도 가능, 원하는 요일마다 가능)\n- 자원봉사내용\n: 무료급식 사업 도시락 포장 및 배달 봉사\n: 봉사자 1인 1~5가구 도보로 도시락 배달 (차량가지고 계시거나 자전거 이용 가능합니다)\n- 자격요건: 도보 봉사 가능한 자( 개인 차량 이용 가능한 자도 가능)\n- 필수 : 봉사 신청 후 복지관에 확인전화 필수! (요일 조율)/ 봉사 일정 확정을 위해 복지관으로 꼭!!!전화 부탁드립니다\n- 장소 : 연희노인복지관 (홍제천로 2길 111)\n연희노인복지관에서 무료급식 지원사업이라는 경로식당 + 도시락 배달 사업을 운영하고 잇습니다\n봉사 내용은 경로식당에서 조리사님이 만들어 주신 도시락을\n도시락 통과 도시락 가방에 담아 거동이 불편하신 어르신들 댁에 배달해 드리는 업무입니다\n하루 봉사도 가능하고, 원하시는 요일에 정기 봉사도 가능합니다\n문의사항은 언제든 연락주세요\n전화 : 02-3143-7778\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 서대문구",
       "detailCheckedAt": "2026-11-29T23:46:05.578156+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "522984",
@@ -18389,9 +18609,9 @@
       "description": "*수어통역 자원봉사자를 모집합니다*\n구세군두리홈에서는 청각장애인 입소자의 원활한 의사소통을 지원해 주실 수어통역 자원봉사자를 모집합니다.\n우리 기관에는 청각장애를 가진 입소자가 생활하고 있어 일상생활 및 상담, 교육, 의료기관 이용 등 필요한 상황에서 원활한 의사소통에 어려움이 있습니다. 이에 수어 의사소통이 가능하신 자원봉사자분의 도움을 받고자 합니다.\n[모집내용]\n모집분야: 수어통역 자원봉사\n활동내용: 청각장애인 입소자와의 의사소통 지원 및 필요 시 수어통역\n활동방법: 정기적인 봉사활동이 아닌, 통역이 필요한 상황 발생 시 사전에 연락드려 봉사 요청\n모집대상: 수어 의사소통 및 통역이 가능하신 분\n활동장소: 구세군두리홈\n활동시간: 통역이 필요한 일정에 따라 사전 협의\n활동횟수: 필요 시 요청\n모집인원: ○명\n*이런 분을 기다립니다\n수어를 통해 청각장애인 입소자의 이야기에 귀 기울이고, 원활한 소통을 도와주실 따뜻한 마음을 가진 분이라면 누구나 환영합니다.\n※ 상시 활동이 부담스러우신 분도 가능합니다.\n평소에는 별도의 활동 없이 봉사자 명단에 등록해 두었다가, 수어통역이 필요한 상황이 발생하면 사전에 연락드려 도움을 요청드리는 방식으로 진행됩니다.\n작은 손길이 누군가에게는 세상과 소통할 수 있는 소중한 연결이 됩니다.\n수어로 따뜻한 마음을 나눠주실 분들의 많은 관심과 참여를 기다립니다.\n문의: 구세군두리홈 ☎ 02-363-5722\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 서대문구",
       "detailCheckedAt": "2026-11-29T23:49:15.142868+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "519990",
@@ -18863,9 +19083,9 @@
       "description": "서울시립 도봉노인종합복지관에서는 어르신들의 여가와 행복한 노후를 위해 다양한 프로그램을 운영하고 있습니다.\n복지관 체력단련실 운영에 도움을 주실 자원봉사자를 모집하오니 많은 관심과 지원을 부탁드립니다.\n- 봉사기간: 2026년 9월 ~\n* 매주 수요일 09:00~12:00(3시간)\n- 장소: 도봉노인종합복지관 3층 체력단련실\n- 활동내용:\n1. 이용회원 예약증 확인 및 수거\n2. 체력단련실 청결관리 등\n- 모집인원: 총 1명\n- 신청방법: VMS 신청 또는 복지관 전화 신청(02-993-9900)\n*VMS로 신청하신 분들도 봉사활동 관련 안내 및 사전 조율을 위해 복지관으로 전화 부탁드립니다\n- 비고: 정기적으로 활동 가능한 봉사자 우대합니다\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 도봉구",
       "detailCheckedAt": "2026-11-29T23:49:39.676904+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "518943",
@@ -19200,7 +19420,7 @@
       "areaName": "서울",
       "place": "누리봄",
       "reqCnt": "5",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-08-31",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "1",
@@ -19217,7 +19437,8 @@
       "detailRegion": "[서울] 서울특별시 광진구",
       "detailCheckedAt": "2026-11-29T23:49:57.946722+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "519125",
@@ -19258,7 +19479,7 @@
       "areaName": "서울",
       "place": "염리데이케어센터 ",
       "reqCnt": "5",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-08-25",
       "actTypeName": "정서지원(말벗,안부전화,상담 등)",
       "termType": "1",
@@ -19393,9 +19614,9 @@
       "description": "옥수종합사회복지관에서는 경로식당 봉사자를 모집하고 있습니다.\n비정기 봉사도 가능하니 많은 분들의 관심과 신청 바랍니다.\n- 봉사내용: 식재료 손질 및 세척, 반찬 및 도시락 용기 소분\n- 기간: 09월 01일 ~ 12월 31일 ※활동요일 협의 가능\n- 장소: 옥수종합사회복지관(성동구 한림말길 16-5) 2층 경로식당\n- 시간: 오전 9시~오후3시 ※시간 협의 가능\n- 인원: 00명(성인)\n- 비고: 비정기적인 봉사활동도 가능하며, 하루 4시간 이상 봉사 시 중식(11시~12시 제공) 제공됩니다.\n봉사신청 시 반드시 복지관으로 먼저 연락해주시기 바랍니다.\n- 담당: 02-2282-1100 / 기획팀 황호준 사회복지사\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 성동구",
       "detailCheckedAt": "2026-11-30T01:29:35.019794+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "518245",
@@ -19546,7 +19767,7 @@
       "areaName": "서울",
       "place": "고려대학교 구로병원",
       "reqCnt": "300",
-      "partCnt": "373",
+      "partCnt": "374",
       "regDate": "2024-10-25",
       "actTypeName": "기타봉사",
       "termType": "1",
@@ -19653,9 +19874,9 @@
       "description": "1. 봉사일자 : 2026-08-28~2027-08-27\n2. 봉사장소 : 임마누엘집 식당\n3. 봉사내용 : 시설 봉사(주방 봉사 활동)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 송파구",
       "detailCheckedAt": "2026-11-29T23:50:20.245824+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "518542",
@@ -19965,7 +20186,7 @@
       "areaName": "서울",
       "place": "서울시 서초구 서운로 19",
       "reqCnt": "0",
-      "partCnt": "36",
+      "partCnt": "37",
       "regDate": "2026-05-12",
       "actTypeName": "업무보조",
       "termType": "1",
@@ -21075,7 +21296,7 @@
       "areaName": "서울",
       "place": "영등포아이존",
       "reqCnt": "4",
-      "partCnt": "4",
+      "partCnt": "5",
       "regDate": "2026-07-28",
       "actTypeName": "정서지원(말벗,안부전화,상담 등)",
       "termType": "1",
@@ -21092,7 +21313,8 @@
       "detailRegion": "[서울] 서울특별시 영등포구",
       "detailCheckedAt": "2026-11-29T23:52:01.379621+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "516425",
@@ -22630,9 +22852,9 @@
       "description": "1. 봉사일자 : 2026-07-01~2026-12-31\n화,금 13:30~ 17:00 (가능한 날짜 협의)\n2. 봉사장소 : KB골든라이프케어 은평 케어센터\n3. 봉사내용 : 이미용서비스\n4. 준비물:미용가위 지참(커트보,분무기,거울 등 센터제공)\n5. 문의 : 김미래 사회복지사 02-385-0520 / 010-9542-5002\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 은평구",
       "detailCheckedAt": "2026-11-29T23:53:21.411454+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "512182",
@@ -24291,9 +24513,9 @@
       "description": "노원구가족센터에서 「공동육아나눔터 환경미화 및 공간관리」 자원봉사자를 모집합니다.\n아래 내용을 확인하신 후 많은 참여 부탁드립니다.\n1. 활 동 명 : 노원구공동육아나눔터 환경미화 및 공간관리\n2. 활동기간 : 2026년 6월 8월 ~ 2026년 12월 31일\n※ 매주 월요일, 수요일, 금요일 활동(공휴일 제외)\n3. 활동시간 : 09:00 ~ 10:00 (기관 사정에 따라 변동될 수 있음)\n4. 활동장소 : 서울특별시 노원구 동일로173가길87 진성빌딩 1층\n5. 모집인원 : 6명\n6. 활동내용 : 공동육아나눔터 내 환경정비 및 장난감·공간 위생관리\n7. 문의 : 가족사업1팀 박윤희 070-4613-0624\n※ 자원봉사자 정보는 신청자와 관리센터만 볼 수 있습니다.\n※ VMS에서 봉사를 신청 후 사업담당자가 개별적으로 연락을 드릴 예정이며, 전화를 드리기 전까지 확정된 것은 아닙니다.\n※ 신청 시 문의를 원하시면 담당자와 연락 가능 시간은 평일 9:00-18:00이며, 12:00-13:00는 점심식사 시간입니다.\n※ 봉사 신청은 반드시 봉사자 본인 이름 및 연락처로 신청해주시기 바랍니다.(대리 신청 불가)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 노원구",
       "detailCheckedAt": "2026-11-29T23:54:42.419331+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "512922",
@@ -24408,9 +24630,9 @@
       "description": "시각장애인 남성을 대상 대중목욕탕 동행\n비장애인경우 쉽게 접근할 수 있는 대중목욕탕 너무 좋죠?\n저희 기관에 자주오시는 전맹 시각장애인 남성분이 대중목욕탕에 가서 뜨끈한 물에 몸을 한번 담그고 싶다는 소박한 소원이 있답니다.\n한달에 한두번정도 2시간정도 시간내서 함께 동행해주실 분을 찾습니다\n1.장 소 : 서울시 관악구\n2.인 원 : 시각장애인 남성 / 각각도 가능\n3.활 동\n- 대중목욕탕 함께 들어가서 조심히 자리 안내 및 이동 도와주기\n- 대기실에서 옷갈아입기 도와주기\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 구로구",
       "detailCheckedAt": "2026-11-29T23:54:48.540543+09:00",
+      "listingChanged": true,
       "activityMajorCode": "99",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "512966",
@@ -24612,9 +24834,9 @@
       "description": "안녕하세요. 구로구발달장애인평생교육센터입니다.\n우리 센터는 발달장애인이 지역사회에서 행복하게 살아갈 수 있도록 지원하는 기관으로 발달장애인의 생애주기에 맞춘 다양한 평생교육 프로그램을 진행하고 있습니다.\n원활한 프로그램 진행을 위하여 봉사자님을 모집하고 있습니다.\n1. 일자 : 상시\n2. 날짜: 월요일~금요일(평일만 가능)\n3. 시간: 12:30~16:00\n4. 봉사장소 : 구로구발달장애인평생교육센터 내부 및 외부\n- 주로 외부활동으로 진행\n5. 봉사내용 : 발달장애인 활동 및 프로그램 지원\n6. 주소: 서울특별시 구로구 안양천로 552, 지상4-5층(고척동)\n7. 필수조건: 중증발달장애인 시설로 이용인들의 안정적인 환경을 위해 3개월 이상 및 월 2~3회 참여가 가능한 자원봉사 선생님을 모집하고 있습니다.\n많은 지원바랍니다.\n* 문의: 황민서 사회복지사(02-2685-9579)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 구로구",
       "detailCheckedAt": "2026-11-29T23:54:59.591767+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "512518",
@@ -24933,9 +25155,9 @@
       "description": "창동종합사회복지관에서는 창2동 지역 내 고립 우려 1인 가구 어르신으 대상으로 청소년 봉사단과 함께 생신, 기념일 축하 및 정서지원 활동을 진행하고 있습니다.\n이에 청소년 봉사활동을 함께 보조해주실 성인 자원봉사자를 모집합니다!\n활동 내용 : 청소년 봉사단 ‘우~아! 살핌’ 정기모임 활동 보조、생신·기념일 축하를 위한 편지쓰기,공예활동, 선물 준비 보조, 어르신 가정 방문 및 생신 축하 활동 동행, 청소년 봉사자 활동 안전관리 및 진행 보조 등\n활동 시간 : 매월 넷째주 토요일 11:00~13:00\n3. 활동 장소 : 창2동 지역사회 및 복지관 내부 활동\n4. 모집 인원 : 1~2명\n5. 모집 대상 : 아동 활동에 관심있는 성인 대학생. 어르신과 세대교류 활동에 관심 있는 자 . 책임감 있고 성실하게 정기 활동이 가능한 자\n6. 문의 : 이웃돌봄팀 김수민 사회복지사 (02-993-3222 / 070-4818-1202)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 도봉구",
       "detailCheckedAt": "2026-11-29T23:55:13.126010+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "510049",
@@ -26681,9 +26903,9 @@
       "description": "65세이상 어르신 주.야간보호센터입니다. 자원봉사자들의 경험과 지혜를 활용하여 어르신들의 정서적 향상을 위하여 자원봉사를 모집합니다.\n1. 봉사일자 : 2026-01-01~2026-12-31\n2. 봉사장소 : 센터내\n3. 봉사내용 : 색종이접기, 수지침, 동화책읽기, 만들기\n4. 연락처 : 02-3665-9966\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 강서구",
       "detailCheckedAt": "2026-11-29T23:56:44.109388+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "469775",
@@ -27067,7 +27289,7 @@
     },
     {
       "seq": "509103",
-      "title": "[신정종합사회복지관] 정서돌봄지원사업 \"봄이 왔어요\" 활동 봉사자 모집",
+      "title": "[신정종합사회복지관] 정서돌봄지원사업 ",
       "centName": "신정종합사회복지관",
       "reqName": "지역돌봄팀",
       "centCode": "07001233",
@@ -27092,7 +27314,8 @@
       "detailRegion": "[서울] 서울특별시 양천구",
       "detailCheckedAt": "2026-11-29T23:57:02.607560+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "509055",
@@ -28300,7 +28523,7 @@
       "areaName": "서울",
       "place": "반포종합사회복지관 305호",
       "reqCnt": "6",
-      "partCnt": "3",
+      "partCnt": "4",
       "regDate": "2026-03-24",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "1",
@@ -29218,9 +29441,9 @@
       "description": "제목 : [강남세움복지관] 평생학습 감성미술 자원봉사자 모집\n세부내용 : 성인 장애인분들의 미술 수업에서 미적 표현을 원활히 할 수 있도록 보조 지원을 합니다.\n1. 모집대상 : 20세 이상\n2. 모집인원 : 2명\n3. 일 정 : 2026년 3월 ~ 2026년 12월\n4. 활동시간 : 매주 금요일 15:00-16:00 / 16:00-17:00\n5. 집결장소 : 강남세움복지관 5층\n6. 활동장소 : 강남세움복지관 6층 프로그램실\n7. 활동내용 : 미술활동 수업 보조\n8. 활동혜택 : 자원봉사시간 인정\n9. 문 의 : 02-2184-8740/8717\n※ 1365, VMS 사이트에서 봉사 신청을 하면 프로그램 담당자가 개별연락을 드립니다. 프로그램 안내를 받은 뒤 최종적으로 봉사자 확정 연락을 다시 드리도록 하겠습니다. 감사합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 강남구",
       "detailCheckedAt": "2026-11-29T23:59:52.350033+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "506611",
@@ -29581,7 +29804,7 @@
       "areaName": "서울",
       "place": "구립서초데이케어센터",
       "reqCnt": "2",
-      "partCnt": "3",
+      "partCnt": "4",
       "regDate": "2026-03-10",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -29598,7 +29821,8 @@
       "detailRegion": "[서울] 서울특별시 서초구",
       "detailCheckedAt": "2026-11-30T00:00:09.439166+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "506064",
@@ -30630,7 +30854,7 @@
       "areaName": "서울",
       "place": "기관 및 어르신 댁",
       "reqCnt": "10",
-      "partCnt": "5",
+      "partCnt": "6",
       "regDate": "2026-02-19",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "1",
@@ -30647,7 +30871,8 @@
       "detailRegion": "[서울] 서울특별시 강북구",
       "detailCheckedAt": "2026-11-30T00:01:12.303184+09:00",
       "activityMajorCode": "02",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "495763",
@@ -31272,7 +31497,7 @@
       "areaName": "서울",
       "place": "내곡느티나무쉼터 3층 아트홀",
       "reqCnt": "2",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-01-26",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "1",
@@ -31289,7 +31514,8 @@
       "detailRegion": "[서울] 서울특별시 서초구",
       "detailCheckedAt": "2026-11-30T00:01:47.439806+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "501872",
@@ -31636,9 +31862,9 @@
       "description": "제목 : [강남세움복지관] 평생학습 요리교실 프로그램 봉사자 모집\n세부내용 : 청년발달장애인을 대상으로 불을쓰지 않고 즐거운 요리를 만듭니다.\n1. 모집대상 : 20세이상\n2. 모집인원 : 2명\n3. 일 정 : 2026년 2월 ~ 2026년 12월\n4. 활동시간 : 매월 첫째, 둘째, 셋째 수요일 16:00~17:30\n5. 집결장소 : 강남세움복지관 5층 프로그램실\n6. 활동장소 : 강남세움복지관 5층 프로그램실\n7. 활동내용 : 불을쓰지 않는 요리 만들기\n8. 활동혜택 : 자원봉사시간 인정\n9. 문 의 : 02-2184-8740/8717\n※ 1365, VMS 사이트에서 봉사 신청을 하면 프로그램 담당자가 개별연락을 드립니다. 프로그램 안내를 받은 뒤 최종적으로 봉사자 확정 연락을 다시 드리도록 하겠습니다. 감사합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 강남구",
       "detailCheckedAt": "2026-11-30T00:02:03.990411+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "503913",
@@ -31985,9 +32211,9 @@
       "description": "가양4복지관에서는 어르신들에게 한 끼 따뜻한 식사를 대접하여\n건강한 일상을 유지해나가실 수 있도록 돕는 급식사업을 운영하고 있습니다.\n어르신들의 건강하고 맛있는 식사 제공을 위한 경로식당 운영지원 활동에\n함께해주실 자원봉사자 선생님들을 모집합니다.\n존중과 섬김의 마음으로 누구나 참여하실 수 있는 쉽고 보람있는 활동입니다.\n많은 참여 부탁드립니다 !!!\n1) 일 시 : 매주 월 ~ 금 18:00~ 13:00 (희망 요일 중 선택)\n2) 장 소 : 서울시 강서구 양천로57길 37, (가양2동 가양4종합사회복지관) 1층 경로식당 (9호선 가양역 1번출구 도보 5분거리)\n3) 활동내용 : 경로식당 운영지원 및 서빙, 도시락 포장 및 배달 등\n4) 기 타 : 2회 이상 활동이 가능하신 분의 참여를 받고 있는 점 참고해주시기 바랍니다.\n5) 문 의 : 02)2668-1231 복지1팀 이재성 사회복지사 (오전 9시~오후 6시)\n*편하게 연락 주세요^^\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 강서구",
       "detailCheckedAt": "2026-11-30T00:02:21.956203+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "502974",
@@ -33120,9 +33346,9 @@
       "description": "1. 활동 기간 - 2026.01.07 ~ 2026.12.31\n2. 활동 요일 - 월, 화, 수, 목, 금 (가능한 날짜 협의)\n3. 활동 시간 - 09:00 ~ 18:00 중 가능한 시간대\n* 1시간만 참여도 가능\n* 봉사활동 요일 및 시간은 전화 (T. 02-385-0520)로 협의\n* 정기 / 비정기 모두 가능\n4. 활동 장소 - KB골든라이프케어 은평 케어센터 (서울시 은평구 연서로 391, 1층)\n5. 문의 - 김미래 사회복지사 ( T. 02-385-0520, HP. 010-9542-5002)\n6. 활동내용\n-어르신들에게 말벗, 이동 도움,프로그램 보조 도움, 배식 활동, 식사후 정리도움 등\n- 프로그램 진행 가능\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 은평구",
       "detailCheckedAt": "2026-11-30T00:03:18.563889+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "501479",
@@ -33483,7 +33709,7 @@
       "areaName": "서울",
       "place": "KB골든라이프케어 위례 빌리지",
       "reqCnt": "20",
-      "partCnt": "17",
+      "partCnt": "18",
       "regDate": "2026-01-05",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -33500,7 +33726,8 @@
       "detailRegion": "[서울] 서울특별시 송파구",
       "detailCheckedAt": "2026-11-30T00:03:40.588848+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "501211",
@@ -34752,9 +34979,9 @@
       "description": "마포동부재가노인복지기관에서는 재가 어르신을 위한 이미용(커트) 봉사자를 모집합니다.\n○봉사기간 : 2026. 1. 1.~(기관과 협의)\n○봉사시간 : 매월 1회 요일 무관(봉사자 일정에 따라 조율 가능)\n○봉사장소 : 마포구 공덕동(기관 프로그램실)\n○활동내용 : 머리 커트 등\n○모집요건 : 어르신을 공경하는 마음을 가진 분\n6개월 이상 정기적으로 활동이 가능한 분\n○봉사신청 : 02-365-7775 / 담당 : 이가연 대리\n어르신들이 필요한 머리 커트를 하시며 사랑을 나눠주실 봉사자님을 기다리고 있습니다! 함께해요♥\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 마포구",
       "detailCheckedAt": "2026-11-30T00:04:38.525536+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "483787",
@@ -34811,9 +35038,9 @@
       "description": "1. 봉사일자 : 2026-01-01~2026-12-31\n2. 봉사장소 : 센터\n3. 봉사내용 : 어르신 거동 시 부축 및 말벗 지원, 인지활동 프로그램 보조, 간단한 청소 등\n4. 문의사항 : 02-357-5775\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 은평구",
       "detailCheckedAt": "2026-11-30T00:04:42.456699+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "412079",
@@ -34841,9 +35068,9 @@
       "description": "1. 활동기간 : 2026년 1월~12월 (주말 불가)\n2. 활동시간 : 오전 9:00~12:00(3시간), 오후 13:30~16:30(3시간) / 최대 6시간\n3. 활동장소 : 서울시 광진구 워커힐로93 정립회관 체육관 1층 정립장애인보호작업장\n4. 활동내용 : 중증장애인 작업활동 지원(쇼핑백 제조, 문구류 포장, 참희망카페 운영지원 등)\n5. 모집인원 : 1일 최대 12명(오전·오후 각 6명) ※ 단체자원봉사 가능\n6. 신청방법 : VMS 홈페이지에서 확인 후 전화(☎02-454-5505)로 일정 협의후에 봉사 가능합니다.\n7. 기 타\n- 전화로 봉사자명, 봉사일자, 봉사시간를 알려주셔야 봉사 불가능 시 연락을 드릴 수 있으니, 꼭 전화 후에 방문 바랍니다.\n- 점심식사는 제공하지 않으며 해당시간은 봉사시간에 포함되지 않습니다.\n8. 문 의 : 정립장애인보호작업장(02-454-5505 자원봉사담당자)\n9. 요청사항\n가, 봉사활동 중에는 마스크를 필히 착용해주시고 작업장 내에서 음료 등 음식물을 취식할 수 없습니다.(카페이용 가능)\n나. 종이제품의 특성상 오염에 취약합니다. 소중히 다뤄주세요.\n다. 발열, 호흡기질환 등 유증상자는 당일 봉사활동에 참여하실 수 없습니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 광진구",
       "detailCheckedAt": "2026-11-30T00:04:43.745437+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "406706",
@@ -35134,9 +35361,9 @@
       "description": "어르신 말벗 도움 및 정서적 지원\n인지 신체 프로그램 보조\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[서울] 서울특별시 은평구",
       "detailCheckedAt": "2026-11-30T00:05:13.487742+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "482792",
@@ -35543,7 +35770,7 @@
       "areaName": "부산",
       "place": "복지관 2층, 3층 프로그램실",
       "reqCnt": "6",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-15",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "1",
@@ -35552,6 +35779,28 @@
       "statusName": "모집중",
       "teenager": "N",
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527239",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
+      "seq": "527403",
+      "title": "어린이복합문화공간 들락날락 정기 활동 봉사단 모집",
+      "centName": "반송종합사회복지관",
+      "reqName": "들락날락",
+      "centCode": "01002115",
+      "reqCode": "26000001",
+      "areaName": "부산",
+      "place": "반송종합사회복지관 들락날락",
+      "reqCnt": "5",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "교육지원(학습지도 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527403",
       "activityMajorCode": "01",
       "activityMajorSource": "mapping"
     },
@@ -35565,7 +35814,7 @@
       "areaName": "부산",
       "place": "수영구장애인복지관 등",
       "reqCnt": "5",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-12-14",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "2",
@@ -35640,7 +35889,7 @@
       "areaName": "부산",
       "place": "광안리 해변로",
       "reqCnt": "20",
-      "partCnt": "3",
+      "partCnt": "4",
       "regDate": "2026-12-16",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -35662,7 +35911,7 @@
       "areaName": "부산",
       "place": "일신기독병원",
       "reqCnt": "1000",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-12-14",
       "actTypeName": "의료지원",
       "termType": "2",
@@ -36096,6 +36345,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527391",
+      "title": "모라복지관 소규모 축제 운영보조",
+      "centName": "모라종합사회복지관",
+      "reqName": "모라종합사회복지관",
+      "centCode": "03002327",
+      "reqCode": "19000002",
+      "areaName": "부산",
+      "place": "모라종합사회복지관",
+      "reqCnt": "5",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "각종행사보조(캠페인,바자회 등)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527391",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "526764",
       "title": "[홀트수영] 성탄절 행사 봉사자 모집",
       "centName": "홀트수영종합사회복지관",
@@ -36235,7 +36506,7 @@
       "areaName": "부산",
       "place": "시그니엘 부",
       "reqCnt": "3",
-      "partCnt": "1",
+      "partCnt": "0",
       "regDate": "2026-12-08",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -36383,7 +36654,7 @@
       "reqCode": "18000001",
       "areaName": "부산",
       "place": "반송종합사회복지관 들락날락",
-      "reqCnt": "1",
+      "reqCnt": "3",
       "partCnt": "1",
       "regDate": "2026-12-11",
       "actTypeName": "기타봉사",
@@ -36428,7 +36699,7 @@
       "areaName": "부산",
       "place": "다비다모자원",
       "reqCnt": "2",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-12-04",
       "actTypeName": "여가선용(각종 취미활동 등)",
       "termType": "2",
@@ -36446,9 +36717,9 @@
       "description": "<2026년 성탄행사 '산타원정대 - 우리가족 성탄레시피' 봉사자 모집>\n다비다모자원에서는 입소자 가족과 함께하는 성탄행사를 진행함에 있어 함께 활동할 봉사자를 모집합니다.\n● 일 시: 2026년 12월 19일 토요일 09:00~13:00(4시간)\n● 모집인원: 2명\n● 활동내용: 성탄케이크 만들기 및 레크레이션 진행 보조\n● 장 소: 다비다모자원\n● 기타사항: VMS자원봉사시간 등록\n● 문 의: 051-244-2508 (담당자: 장예진)\n많은 관심과 참여 부탁드립니다. 함께 즐겁게 봉사활동에 참여해보아요!\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 서구",
       "detailCheckedAt": "2026-12-05T03:15:20.249096+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525197",
@@ -36481,6 +36752,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527393",
+      "title": "[연말 나눔 준비] 센터 도착 물품 운반 및 정리 보조 봉사자 모집",
+      "centName": "해운대구청 해운대구 드림스타트",
+      "reqName": "해운대구드림스타트",
+      "centCode": "11001381",
+      "reqCode": "21000001",
+      "areaName": "부산",
+      "place": "해운대구드림스타트센터",
+      "reqCnt": "3",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527393",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527191",
       "title": "[문현노인복지관] 노년사회화 프로그램 업무 보조 자원봉사자 모집",
       "centName": "문현노인복지관",
@@ -36490,7 +36783,7 @@
       "areaName": "부산",
       "place": "문현노인복지관",
       "reqCnt": "5",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-14",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -36556,6 +36849,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527402",
+      "title": "2027년 1월 경로식당 자원봉사",
+      "centName": "사하사랑채 노인복지관",
+      "reqName": "사하사랑채노인복지관",
+      "centCode": "13000936",
+      "reqCode": "21000001",
+      "areaName": "부산",
+      "place": "사하사랑채노인복지관",
+      "reqCnt": "3",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "업무보조",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527402",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "526593",
       "title": "어린이집 자원봉사자를 모집합니다.",
       "centName": "포레나숲어린이집",
@@ -36596,7 +36911,7 @@
       "areaName": "부산",
       "place": "사하사랑채노인복지관",
       "reqCnt": "3",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-16",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -36618,7 +36933,7 @@
       "areaName": "부산",
       "place": "부산북구시니어클럽",
       "reqCnt": "4",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-15",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -36952,7 +37267,7 @@
       "areaName": "부산",
       "place": "남구노인복지관",
       "reqCnt": "10",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-12-10",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "2",
@@ -36994,7 +37309,7 @@
       "areaName": "부산",
       "place": "남구노인복지관 1층 로비",
       "reqCnt": "0",
-      "partCnt": "0",
+      "partCnt": "2",
       "regDate": "2026-12-08",
       "actTypeName": "교육지원(학습지원 등)",
       "termType": "1",
@@ -38015,37 +38330,6 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "526522",
-      "title": "중등 1학년 학습지도하실 자원봉사자 선생님을 모집합니다.",
-      "centName": "오해피데이지역아동센터",
-      "reqName": "오해피데이지역아동센터",
-      "centCode": "17000774",
-      "reqCode": "17000001",
-      "areaName": "부산",
-      "place": "오해피데이지역아동센터",
-      "reqCnt": "2",
-      "partCnt": "0",
-      "regDate": "2026-12-02",
-      "actTypeName": "교육지원(학습지도 등)",
-      "termType": "1",
-      "termTypeName": "정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=526522",
-      "activityPeriodRaw": "2026-12-02 ~ 2027-03-31",
-      "activityStart": "2026-12-02",
-      "activityEnd": "2027-03-31",
-      "recruitmentPeriodRaw": "2026-12-02 ~ 2027-03-31",
-      "recruitmentStart": "2026-12-02",
-      "recruitmentEnd": "2027-03-31",
-      "description": "1. 봉사 일시: 매주 월요일 오후 6시~8시\n매주 화요일 오후 6시~8시\n2. 봉사 내용: 중학교 1학년 수학 학습지도\n봉사활동 신청 후 아래 담당자 연락처로 연락주시면 확인이 더 빠릅니다. 감사합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
-      "detailRegion": "[부산] 부산광역시 동래구",
-      "detailCheckedAt": "2026-12-05T03:16:04.587960+09:00",
-      "activityMajorCode": "01",
-      "activityMajorSource": "official"
-    },
-    {
       "seq": "526509",
       "title": "[영도구종합사회복지관] 1인가구 참여형 식생활 돌봄 네트워크 &#39;따신식탁&#39; 자원봉사자 모집",
       "centName": "영도구종합사회복지관",
@@ -38736,9 +39020,9 @@
       "description": "청소 및 환경미화 봉사자 모집 안내\n동래센트럴파크하이츠 다함께돌봄센터에서는 깨끗하고 쾌적한 환경 조성을 위해 함께해주실 청소 및 환경미화 봉사자를 모집합니다.\n활동 내용: 센터 내·외부 청소 및 정리정돈\n활동 시간: 2026년 12월~2027년 1월 오전 9시~12시 or 오후 2시~6시 (구체적인 시간은 협의 가능하며 단발성 봉사활동도 가능합니다.)\n활동 장소: 동래센트럴파크하이츠 다함께돌봄센터(부산시 동래구 문화로33, 207동 주민공동시설)\n모집 대상: 청소 및 정리정돈 활동을 위해 기본적인 신체 활동이 가능한 분. (아동시설이므로 아동학대 및 범죄 경력 조회를 요청할 수 있습니다.)\n문의 및 신청: 051-557-5078 (신청 후 시간 조정을 위해 센터로 연락부탁드립니다.)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 동래구",
       "detailCheckedAt": "2026-11-30T00:06:46.849841+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526164",
@@ -38766,9 +39050,9 @@
       "description": "〈부산진구장애인복지관 도시락 배달 자원봉사자 모집〉\n-주요활동: 굿모닝 도시락 배달\n-봉사기간: 2026년 11월 30일 ~ 2027년 1월 30일(주말 제외)\n-봉사시간: 07:00~10:00\n지역사회에 따뜻한 나눔을 실천할 자원봉사자분들의 많은 관심과 참여 부탁드립니다.\n신청 및 문의사항은 아래 번호로 연락 부탁드립니다.\n부산진구장애인복지관 이영환 사회복지사\n☎ 051-808-8190\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 부산진구",
       "detailCheckedAt": "2026-11-30T00:06:48.036951+09:00",
+      "listingChanged": true,
       "activityMajorCode": "02",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525970",
@@ -38885,35 +39169,6 @@
       "description": "1. 봉사일자 : 2026-11-26~\n2. 봉사장소 : 시설 내 생활실\n3. 봉사내용 : 어르신을 대상으로 이미용서비스를 제공가능 하신 분! 지원 해주세요. 커트를 주로 하며 파마를 하시는 어르신은 없습니다.\n미용봉사활동을 통해서 경험과 경력을 쌓고 싶으신 분도 대환영입니다.\n4. 문의전화 : 051)337-0660\n* 문의사항이 있으시면 언제든지 위 연락처로 전화주십시오. 감사합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시",
       "detailCheckedAt": "2026-11-30T00:06:57.809612+09:00",
-      "activityMajorCode": "01",
-      "activityMajorSource": "official"
-    },
-    {
-      "seq": "525966",
-      "title": "초등 1학년~6학년 학습지도 하실 자원봉사자 선생님을 모집합니다.",
-      "centName": "오해피데이지역아동센터",
-      "reqName": "오해피데이지역아동센터",
-      "centCode": "17000774",
-      "reqCode": "17000001",
-      "areaName": "부산",
-      "place": "오해피데이지역아동센터",
-      "reqCnt": "10",
-      "partCnt": "0",
-      "regDate": "2026-11-25",
-      "actTypeName": "교육지원(학습지도 등)",
-      "termType": "1",
-      "termTypeName": "정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=525966",
-      "activityStart": "2026-11-25",
-      "activityEnd": "2026-12-31",
-      "recruitmentStart": "2026-11-25",
-      "recruitmentEnd": "2026-12-31",
-      "description": "1. 봉사일시: 매주 월요일 오후 3시 ~ 오후 6시\n매주 화요일 오후 3시 ~ 오후 6시\n매주 수요일 오후 3시 ~ 오후 6시\n매주 목요일 오후 3시 ~ 오후 6시\n매주 금요일 오후 3시 ~ 오후 6시\n2. 봉사내용: 초등 1학년~6학년 국어, 수학, 사회, 과학 문제집 풀이 지도 및 놀이활동 보조\n봉사활동 신청하시고 아래 담당자 연락처로 문자 남기시거나 연락주시면 확인이 더 빠릅니다. 감사합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
-      "detailRegion": "[부산] 부산광역시 동래구",
-      "detailCheckedAt": "2026-11-30T00:06:58.990130+09:00",
       "activityMajorCode": "01",
       "activityMajorSource": "official"
     },
@@ -39354,9 +39609,9 @@
       "description": "따뜻한 손길로 아름다움과 행복을 나눠주세요!\n안녕하세요 무지개언덕노인전문요양센터입니다.\n어르신들에게 사랑과 정성을 전할 이미용 봉사 자원봉사자를 모집합니다.\n여러분의 작은 재능과 따뜻한 마음이 누군가에게는 큰 기쁨과 행복이 됩니다.\n■ 모집 대상\n이미용 봉사에 관심과 재능이 있으신 분\n미용 관련 자격증 소지자 및 경력자\n이웃사랑을 실천하고 싶은 자원봉사자\n■ 봉사 내용\n어르신 이미용 봉사\n커트 및 간단한 헤어 손질\n■ 봉사 일정\n일시: 추후 협의\n장소: 무지개언덕노인전문요양센터\n여러분의 재능 나눔이 누군가에게는 아름다운 선물이 됩니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 북구",
       "detailCheckedAt": "2026-11-30T00:07:18.413416+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525480",
@@ -39735,9 +39990,9 @@
       "description": "성인 장애인을 대상으로 교육봉사활동에 참여할 자원봉사인을 모집합니다!\n학령기 제도권 교육을 제대로 수료하지 못한 성인 장애인을 대상으로 기초문해반, 초 중 고 검정고시반, 컴퓨터 실용반이 운영됩니다.\n-----------------------------------------------------------------------------\n< 모집분야 >\n- 컴퓨터 기초(한글 문서, 타자연습)\n매주 금요일\n오후 4시 ~ 6시\n가능한 시간 및 기간은 말씀해 주시면 조율 됩니다.\n* 수업일정(봉사일정) - 2026년 현재 ~ 2026년 12월 (이후에도 계속 가능합니다.)\n* 수업 해주실 분은 성별 나이 제한 없습니다.\n*신청 후 문자 한 통(010-6214-8369) 부탁드립니다.\n문자를 보내주셔야 신청 확인이 빠릅니다.\n문자내용 : 성함/나이/직업/희망하는과목/봉사가능시간/간략한자기소개(지원동기 등)\n문의사항 편하게 연락주세요!\n장애인참배움터 051-515-0859\n김한솔 교육팀장 010-6214-8369\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 동래구",
       "detailCheckedAt": "2026-11-30T00:07:41.899039+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "524779",
@@ -39836,7 +40091,7 @@
       "areaName": "부산",
       "place": "화명종합사회복지관 어린이도서관",
       "reqCnt": "6",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-11-05",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -40642,9 +40897,9 @@
       "description": "* 사업명: 경로식당 뒷정리 보조\n* 일시: 월~금 11:00~13:00(요일, 시간 협의 가능)\n* 모집인원: 5명\n* 내용: 설거지 및 주방 뒷정리\n점심식사제공 됩니다!\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 북구",
       "detailCheckedAt": "2026-11-30T00:08:28.985298+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "522958",
@@ -43300,9 +43555,9 @@
       "description": "1. 봉사일자 : 2026-07-28~2026-12-31\n2. 봉사장소 : 부산 해운대구 세실로79, 5층\n3. 봉사내용 : 어르신들 주간보호센터 업무보조 및 환경정리\n*자원봉사 시간이 필요한 대학생분들 환영합니다.\n*기타 문의 사항은 051-711-9309로 연락부탁드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 해운대구",
       "detailCheckedAt": "2026-11-30T00:10:42.271328+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "516522",
@@ -44555,9 +44810,9 @@
       "description": "-활동주기는 이미용 자원봉사자의 상황에 따라 지정 할 수 있습니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 영도구",
       "detailCheckedAt": "2026-11-30T00:11:52.738536+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "512995",
@@ -45137,9 +45392,9 @@
       "description": "1. 봉사일자 : 2026-05-28~2026-05-28\n2. 봉사장소 : 부산광역시 연제구 고분로4\n3. 봉사내용 : 이미용 봉사\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 연제구",
       "detailCheckedAt": "2026-11-30T00:12:19.878384+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "511284",
@@ -45894,9 +46149,9 @@
       "description": "1. 봉사일자 : 2026-04-22~2027-03-31\n2. 봉사장소 : 은화노인요양원 생활실\n3. 봉사내용 : 이미용봉사\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 해운대구",
       "detailCheckedAt": "2026-11-30T00:12:57.487186+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "509677",
@@ -47523,9 +47778,9 @@
       "description": "남구에 소재하고 있는 가나병원에서 이미용 자원봉사자를 모집합니다.\n참여 원하시는 분들은 사회사업실로 전화 부탁드립니다^^\n1. 모집기간 : 상시모집\n2. 장 소 : 부산광역시 남구 유엔평화로 156 가나병원\n3. 활동시간 : 매주 화요일13:30 ~ 15:30\n4. 문 의 : 070-4763-4342 사회사업실\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 남구",
       "detailCheckedAt": "2026-11-30T00:14:28.588881+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "505931",
@@ -47553,9 +47808,9 @@
       "description": "안녕하세요 부산 중구 굿모닝주야간보호센터입니다.\n어르신의 이미용 지원해주실 재능기부 봉사자를 모집합니다.\n매월 첫째주 월요일이나 매월 1회 정기적으로 자원봉사자 모집합니다.\n* 모집대상 : 어르신 이미용 봉사자\n* 봉사내용 : 어르신 이미용 봉사\n* 활동기간 : 상시모집\n* 활동요일 : 매월 1회 월요일(협의 후 조정가능)\n* 활동시간 : (협의 후 조정)\n* 모집인원 : 00명\n* 모집제한 : 이미용 자격증 소지자(초보자도 가능) 또는 이미용 봉사 유경험자.\n미용을 배우고 계신 분이라면 환영합니다.\n* 활동장소 : 굿모닝주야간보호센터\n* 문의전화 : ☎ 051-468-3588\n신청 후 전화로 꼭 확인부탁드립니다!\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 중구",
       "detailCheckedAt": "2026-11-30T00:14:32.533734+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "505930",
@@ -47786,9 +48041,9 @@
       "description": "안나모자원 학습 및 정서지원 봉사자를 모집합니다\n- 지원대상 : 초등학교(여) 및 중학생(남)\n- 일 시 : 2026년 3월 ~ 12월 매주 토요일 오전(차후 일정변경가능)\n- 내 용 : 학습 및 정서지원\n- 문의사항이 있을 시 모자원(241-2421)으로 전화주세요 ^^\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 서구",
       "detailCheckedAt": "2026-11-30T00:14:46.776139+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "505328",
@@ -49142,7 +49397,7 @@
       "areaName": "부산",
       "place": "11층 옥상 하늘 정원",
       "reqCnt": "0",
-      "partCnt": "16",
+      "partCnt": "17",
       "regDate": "2026-02-11",
       "actTypeName": "기타(시설봉사)",
       "termType": "1",
@@ -49159,7 +49414,8 @@
       "detailRegion": "[부산] 부산광역시 사하구",
       "detailCheckedAt": "2026-11-30T00:15:58.060277+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "503972",
@@ -50121,9 +50377,9 @@
       "description": "주말 동안 장애인의 안전한 활동을 함께 지원해 주실 자원봉사자를 모집합니다.\n1. 봉사일자\n2026. 1. 4. ~ 2026. 12. 27.\n매주 토요일·일요일 10:00~17:00 (봉사시간 협의 가능)\n2. 봉사장소\n서구장애인복지관\n3. 봉사내용\n주말주간일시보호사업 이용장애인 케어 및 활동보조\n4. 모집인원\n2명\n5. 봉사시간\n실제 봉사활동 시간에 따라 봉사시간이 인정됩니다.\n6. 문의\n박서진 사회복지사\n070-8915-3942\n051-242-3930\n장애인과 함께 따뜻한 주말을 만들어 갈 여러분의 많은 관심과 참여를 기다립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[부산] 부산광역시 서구",
       "detailCheckedAt": "2026-11-30T00:16:52.412878+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "504804",
@@ -51563,7 +51819,7 @@
       "areaName": "대구",
       "place": "주1회 유선, 월1회 대면",
       "reqCnt": "5",
-      "partCnt": "2",
+      "partCnt": "5",
       "regDate": "2026-12-14",
       "actTypeName": "정서지원(말벗,안부전화,상담 등)",
       "termType": "1",
@@ -51637,6 +51893,50 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527385",
+      "title": "<2027년 달서구가족센터 다문화가족자녀 기초학습교실 프로그램 정기 자원봉사자 모집-신규>",
+      "centName": "달서구건강가정다문화가족지원센터",
+      "reqName": "달서구건강가정다문화가족지원센터",
+      "centCode": "13000048",
+      "reqCode": "13000001",
+      "areaName": "대구",
+      "place": "달서구 야외음악당로 13길 60",
+      "reqCnt": "1",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "교육지원(학습지도 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527385",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
+      "seq": "527381",
+      "title": "한마음주야간보호센터 자원봉사모집(어르신)",
+      "centName": "한마음주야간보호센터",
+      "reqName": "한마음주야간보호센터",
+      "centCode": "19000335",
+      "reqCode": "19000001",
+      "areaName": "대구",
+      "place": "생활실내외",
+      "reqCnt": "3",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527381",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527303",
       "title": "정기, 비정기 이미용 봉사자 모집합니다.",
       "centName": "행복한 효경(노인요양시설)",
@@ -51655,6 +51955,28 @@
       "statusName": "모집중",
       "teenager": "N",
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527303"
+    },
+    {
+      "seq": "527264",
+      "title": "[가정종합사회복지관] 청소년 1:1 학습지도 교육 자원봉사자 모집",
+      "centName": "가정종합사회복지관",
+      "reqName": "가정종합사회복지관",
+      "centCode": "01002174",
+      "reqCode": "02000006",
+      "areaName": "대구",
+      "place": "가정종합사회복지관",
+      "reqCnt": "10",
+      "partCnt": "0",
+      "regDate": "2026-12-15",
+      "actTypeName": "교육지원(학습지도 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527264",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
     },
     {
       "seq": "527168",
@@ -51841,6 +52163,28 @@
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527054"
     },
     {
+      "seq": "527388",
+      "title": "어르신 프로그램 접수 보조 봉사",
+      "centName": "서구노인복지관",
+      "reqName": "서구노인복지관",
+      "centCode": "17000030",
+      "reqCode": "17000001",
+      "areaName": "대구",
+      "place": "서구노인복지관(서구 문화로 288",
+      "reqCnt": "0",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527388",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527344",
       "title": "아이돌봄",
       "centName": "대한사회복지회 잉아터",
@@ -51850,7 +52194,7 @@
       "areaName": "대구",
       "place": "대한사회복지회 잉아터",
       "reqCnt": "5",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-16",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "2",
@@ -52034,9 +52378,9 @@
       "description": "월배노인종합복지관 2027년 1학기 노년사회화교육 강좌 수강접수 자원봉사자를 모집합니다.\n- 활동기간: 2026. 12. 21.(월) ~ 12. 23.(수) / 09:00 ~ 18:00\n2026. 12. 28.(월) ~ 12. 31.(목) / 09:00 ~ 18:00\n※ 하루, 이틀 등 원하시는 날짜에만 활동하시는 것도 가능합니다.\n- 활동장소: 월배노인종합복지관 1층 대강당\n- 활동내용: 수강 접수 및 어르신 안전관리(컴퓨터 활용 가능자)\n- 모집인원: 제한없음\n- 신청방법: 전화 접수\n- 문의: 월배노인종합복지관 교육복지팀 한지웅 팀장\n☎ 053-710-1220\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[대구] 대구광역시 달서구",
       "detailCheckedAt": "2026-11-30T00:18:09.772439+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "524326",
@@ -52189,6 +52533,26 @@
       "activityMajorSource": "mapping"
     },
     {
+      "seq": "527397",
+      "title": "★★ (긴급) 이미용 자원봉사를 구합니다",
+      "centName": "선명요육원",
+      "reqName": "선명요육원",
+      "centCode": "05001669",
+      "reqCode": "05000002",
+      "areaName": "대구",
+      "place": "생활관 내",
+      "reqCnt": "2",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527397"
+    },
+    {
       "seq": "526336",
       "title": "[달서구정신건강복지센터] 주간재활프로그램 보조 자원봉사자 모집",
       "centName": "달서구정신건강복지센터",
@@ -52228,9 +52592,9 @@
       "centCode": "15000268",
       "reqCode": "15000001",
       "areaName": "대구",
-      "place": "참공부방",
+      "place": "참사람지역아동센터",
       "reqCnt": "5",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-12-15",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "1",
@@ -52439,28 +52803,6 @@
       "detailCheckedAt": "2026-12-05T03:16:35.090906+09:00",
       "activityMajorCode": "01",
       "activityMajorSource": "official"
-    },
-    {
-      "seq": "527264",
-      "title": "[가정종합사회복지관] 청소년 1:1 학습지도 교육 자원봉사자 모집",
-      "centName": "가정종합사회복지관",
-      "reqName": "가정종합사회복지관",
-      "centCode": "01002174",
-      "reqCode": "02000006",
-      "areaName": "대구",
-      "place": "가정종합사회복지관",
-      "reqCnt": "10",
-      "partCnt": "0",
-      "regDate": "2026-12-15",
-      "actTypeName": "교육지원(학습지도 등)",
-      "termType": "1",
-      "termTypeName": "정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527264",
-      "activityMajorCode": "01",
-      "activityMajorSource": "mapping"
     },
     {
       "seq": "526986",
@@ -52883,7 +53225,7 @@
       "areaName": "대구",
       "place": "기빙플러스 대구대현프리몰점",
       "reqCnt": "0",
-      "partCnt": "3",
+      "partCnt": "4",
       "regDate": "2026-11-25",
       "actTypeName": "기타봉사",
       "termType": "2",
@@ -53413,7 +53755,7 @@
       "areaName": "대구",
       "place": "대구파티마병원 외래",
       "reqCnt": "10",
-      "partCnt": "7",
+      "partCnt": "8",
       "regDate": "2026-10-16",
       "actTypeName": "의료지원",
       "termType": "1",
@@ -53531,7 +53873,7 @@
       "areaName": "대구",
       "place": "마중물일터 소망담은 베이커리",
       "reqCnt": "0",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-11-10",
       "actTypeName": "취업지원",
       "termType": "1",
@@ -54138,7 +54480,7 @@
       "areaName": "대구",
       "place": "범물종합사회복지관",
       "reqCnt": "10",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-10-15",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "2",
@@ -54155,7 +54497,8 @@
       "detailRegion": "[대구] 대구광역시 수성구",
       "detailCheckedAt": "2026-11-30T00:20:01.453352+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "522783",
@@ -55044,7 +55387,7 @@
       "areaName": "대구",
       "place": "대구 중구 청춘주간보호센터",
       "reqCnt": "5",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-08-17",
       "actTypeName": "여가선용(각종 취미활동 등)",
       "termType": "2",
@@ -55061,7 +55404,8 @@
       "detailRegion": "[대구] 대구광역시 중구",
       "detailCheckedAt": "2026-11-30T00:21:00.555201+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "518069",
@@ -55410,9 +55754,9 @@
       "description": "주간활동지원센터에서 성인발달장애인 대상으로 사회활동지원(외출동행,야외활동 프로그램 보조) 봉사자 모집합니다.\n문자 주시면 상담 가능합니다.\n1. 기 간 : 상시모집, 13:00-16:30\n2. 장 소 : 대구남산복지재단 주간활동지원센터 2층, 마중물지역사회학교\n3. 봉사내용 : 성인발달장애인 사회활동지원(외출동행,야외활동 프로그램 보조)\n4. 봉사시간 : 13:00~16:30(총3.5시간 - 소그룹활동) 또는 09:00~18:00(총9시간 - 야외체험활동)\nex)다이어트댄스, 음악줄넘기, 난타, 특수체육, 소그룹활동(대구 내 지역 나드리, 문화체험활동 등), 야외체험활동(경주,부산,울산,거제,진해 등)\n5. 자격요건: 성인발달장애인에 관심있는 성인 누구나 신청가능함.\n*담당자 : 성하연 사회복지사 / 010-9908-3085\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[대구] 대구광역시",
       "detailCheckedAt": "2026-11-30T00:21:19.345874+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "516193",
@@ -55850,9 +56194,9 @@
       "description": "1. 봉사일자: 2025-07-01~\n2. 봉사장소: 선린장애인보호작업장(대구 북구 관음동로9길 10-25 B동 (관음동)\n3. 봉사내용: 단순 포장, 단순 조립 등 단순 임가공 작업\n선린장애인보호작업장은 대구 북구 칠곡 관음동에 위치한 장애인직업재활시설로서\n20~50대 지적 장애인 20분 정도가 시설을 이용 중에 있습니다.\n단순 임가공 작업 특성상 단가가 낮고 생산성이 떨어져\n장애인 근로인 및 훈련인 분들의 임금 보전 및 임금 증대를 위하여\n작업에 도움을 주실 자원봉사자 분을 모집합니다.\n단순 포장과 단순 조립 등 낮은 수준의 간단한 작업으로\n앉아서 단순 반복하는 임가공 작업입니다.\n매주 월~금요일 오전 9시~오후 5시 편하신 일정에 오셔도 됩니다.\n참여를 희망하시는 분들의 많은 관심 부탁드립니다. ^^\n※ 봉사활동 신청하신 후 아래 연락처로 연락주세요. ※\n선린장애인보호작업장 053-324-1701\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[대구] 대구광역시 북구",
       "detailCheckedAt": "2026-11-30T00:21:41.887504+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "514518",
@@ -58383,9 +58727,9 @@
       "description": "<장난감도서관 장난감 소독 자원봉사자 모집>\n장난감도서관에 비치된 대여용 장난감을 소독하는 봉사활동을 해주실 자원봉사자를 모집합니다.\n1. 활동 내용: 장난감을 닦고 소독 기계에 넣은 뒤 포장하여 진열하기\n2. 활동 시간 (요일 및 시간 자율 선택 가능)\n- 화~금 14:00~18:00 (4시간)\n- 토(오전) 10:00~12:00 (2시간)\n- 토(오후) 13:00~16:00 (3시간)\n* 장난감별로 다루는 방법을 이해하는 과정이 필요하기 때문에 1회성 활동은 어렵습니다. 정기적으로 참여해주실 수 있는 분을 모집합니다.^^\n* 앉아서 소독하고, 무겁거나 어려운 것 없습니다.^^\n3. 요건\n- 어린 아이들이 이용하는 공간이라, 흡연자의 경우 봉사활동이 제한될 수 있습니다.\n4. 문의: 안심종합사회복지관 ☎053)962-4137 (신청 후 전화 주시면 더욱 빠른 응대가 가능합니다.)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[대구] 대구광역시 동구",
       "detailCheckedAt": "2026-11-30T00:24:04.050103+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "504497",
@@ -58648,9 +58992,9 @@
       "description": "본 복지관에서는 지역주민들이 자유롭게 독서활동을 할 수 있는 ‘행복도서관’을 운영하고 있습니다.\n행복작은도서관의 도서 대출 및 반납, 기타 사서 업무를 담당해주실 자원봉사자를 모집하고 있습니다.\n- 일시: 매주 화, 목요일 13:00~18:00(요일 선택 가능)\n- 내용: 도서 대출 및 반납, 도서 정리 등 도서관 전반 관리 업무\n- 모집인원: 요일별 1명 배치\n- 신청방법: VMS 신청 또는 전화 신청(053-755-9392)\n- 문의: 이지혜 선임사회복지사 070-8834-0475\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[대구] 대구광역시 동구",
       "detailCheckedAt": "2026-11-30T00:24:14.852700+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "504855",
@@ -58894,7 +59238,7 @@
       "areaName": "대구",
       "place": "안심제1종합사회복지관",
       "reqCnt": "10",
-      "partCnt": "1",
+      "partCnt": "3",
       "regDate": "2026-02-26",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "1",
@@ -58911,7 +59255,8 @@
       "detailRegion": "[대구] 대구광역시 동구",
       "detailCheckedAt": "2026-11-30T00:24:28.278844+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "505134",
@@ -60161,9 +60506,9 @@
       "description": "1. 봉사일자: 2026년 1월 2일 금요일~2026년 12월 31 목요일\n2. 봉사장소: 동천장난감도서관내 소독실(대구광역시 북구 대천로 77, 행복북구통합가족센터 3층)\n3. 봉사내용: 장난감 소독 및 정리, 도서관내 업무 보조\n4. 봉사시간: 화요일~토요일\n1)A타임: 10시~12시\n2)B타임: 14시~17시\n3)C타임: 17시~19시 (14~19시 가능)\n5. 기타사항: 각 타임별 시간은 정해져 있으나 자원봉사자의 활동가능 시간에 따라 조정 가능합니다.\n* 꾸준히 참여 가능한 자원봉사자면 좋겠습니다.\n* 자원봉사 신청 후 일정 확인을 위해 담당자 번호(053-327-2508)로 전화부탁드립니다.(화~토 10시~19시(점심시간 제외) 전화연결 가능합니다.)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[대구] 대구광역시 북구",
       "detailCheckedAt": "2026-11-30T00:25:30.083097+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "498141",
@@ -60205,7 +60550,7 @@
       "areaName": "대구",
       "place": "열린지역아동센터",
       "reqCnt": "10",
-      "partCnt": "29",
+      "partCnt": "30",
       "regDate": "2026-02-23",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "1",
@@ -61224,7 +61569,7 @@
       "areaName": "인천",
       "place": "검단구 다함께돌봄센터 7호점",
       "reqCnt": "2",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-11-17",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "1",
@@ -61240,6 +61585,36 @@
       "description": "■ 봉사활동 장소\n기관명: 검단구 다함께돌봄센터 7호점\n주소: 인천광역시 검단구 원당대로 623, 2층 다함께돌봄센터(마전동 행정복지센터)\n■ 봉사활동 기간 및 시간\n활동기간: 2027년 1월 4일 ~ 2월 26일\n활동시간: 평일 13:00~17:00\n참여방법: 최소 3일 이상, 봉사활동 요일 협의 가능\n■ 봉사활동 내용\n아동 숙제 및 기초학습 지도\n독서지도 및 책 읽기 활동 지원\n보드게임 지도 및 놀이활동 지원\n센터 프로그램 준비 및 활동 보조\n문의는 센터 전화(032-567-1388)로 연락 부탁드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[인천] 인천광역시 검단구",
       "detailCheckedAt": "2026-11-30T00:26:14.897979+09:00",
+      "activityMajorCode": "01",
+      "activityMajorSource": "official",
+      "listingChanged": true
+    },
+    {
+      "seq": "482467",
+      "title": "[신흥장애인종합복지관] 복지관 식당 자원봉사자 모집",
+      "centName": "신흥장애인종합복지관",
+      "reqName": "신흥장애인종합복지관",
+      "centCode": "08000956",
+      "reqCode": "26000001",
+      "areaName": "인천",
+      "place": "복지관 3층 식당",
+      "reqCnt": "2",
+      "partCnt": "4",
+      "regDate": "2025-04-24",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=482467",
+      "activityStart": "2026-01-01",
+      "activityEnd": "2026-12-31",
+      "recruitmentStart": "2026-01-01",
+      "recruitmentEnd": "2026-12-31",
+      "description": "[복지관 식당 봉사자 모집]\n- 일 시 : 12월 평일중 (30, 31일 제외), 오전 9시 30분 ~ 오후 1시 30분\n- 장 소 : 복지관 3층 식당\n- 내 용 : 식재료 정리, 배식 및 설거지, 식당 청소, 정리\n- 문 의 : 미래전략팀 (032-880-2422)\n온라인 신청 후 032-880-2422로 연락해주셔야 신청이 완료되오니, 반드시 전화 부탁드립니다!\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
+      "detailRegion": "[인천] 인천광역시 제물포구",
+      "detailCheckedAt": "2026-11-30T00:33:41.431808+09:00",
       "activityMajorCode": "01",
       "activityMajorSource": "official"
     },
@@ -61437,28 +61812,6 @@
       "activityMajorSource": "mapping"
     },
     {
-      "seq": "527108",
-      "title": "12.25(성탄절) 14:00~18:00 헌혈의집 구월센터 헌혈자 안내",
-      "centName": "대한적십자사 인천광역시혈액원",
-      "reqName": "대한적십자사 인천혈액원 헌혈지원팀",
-      "centCode": "11001007",
-      "reqCode": "11000008",
-      "areaName": "인천",
-      "place": "헌혈의집 구월센터",
-      "reqCnt": "1",
-      "partCnt": "3",
-      "regDate": "2026-12-11",
-      "actTypeName": "기타(지역사회봉사)",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527108",
-      "activityMajorCode": "04",
-      "activityMajorSource": "mapping"
-    },
-    {
       "seq": "527014",
       "title": "[만월종합사회복지관]12/24 크리스마스 키캡 만들기 자원봉사자 모집",
       "centName": "만월종합사회복지관",
@@ -61468,7 +61821,7 @@
       "areaName": "인천",
       "place": "만월종합사회복지관",
       "reqCnt": "3",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-12-10",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -61490,7 +61843,7 @@
       "areaName": "인천",
       "place": "누리마루아동복지종합센터",
       "reqCnt": "4",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-12-07",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -61554,7 +61907,7 @@
       "areaName": "인천",
       "place": "부평구 부개1동",
       "reqCnt": "5",
-      "partCnt": "0",
+      "partCnt": "2",
       "regDate": "2026-12-08",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "2",
@@ -61596,7 +61949,7 @@
       "areaName": "인천",
       "place": "학익동 195-9",
       "reqCnt": "70",
-      "partCnt": "22",
+      "partCnt": "23",
       "regDate": "2026-12-14",
       "actTypeName": "기타봉사",
       "termType": "2",
@@ -61660,36 +62013,6 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "525987",
-      "title": "한가지 송년회 행사 보조",
-      "centName": "사단법인 한부모가족회 한가지",
-      "reqName": "사단법인 한부모가족회 한가지",
-      "centCode": "19000851",
-      "reqCode": "19000001",
-      "areaName": "인천",
-      "place": "부일MG새마을금고본점 2층",
-      "reqCnt": "5",
-      "partCnt": "5",
-      "regDate": "2026-11-25",
-      "actTypeName": "기타봉사",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=525987",
-      "activityStart": "2026-12-19",
-      "activityEnd": "2026-12-19",
-      "recruitmentStart": "2026-11-25",
-      "recruitmentEnd": "2026-12-17",
-      "description": "2026년 12월 19일 토요일 10시30분 ~14시 30분\n장소: 부일MG새마은금고 본점 2층 교통: 부평시장역 4번 출구에서 약 240m\n내용: 한부모가족회 한가지 송년회 행사보조\n문의 10시~ 18시 (점심시간 12시~13시 제외) 032-525-5188/010-8263-5188\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
-      "detailRegion": "[인천] 인천광역시 부평구",
-      "detailCheckedAt": "2026-11-30T00:26:25.778206+09:00",
-      "listingChanged": true,
-      "activityMajorCode": "99",
-      "activityMajorSource": "official"
-    },
-    {
       "seq": "527176",
       "title": "(긴급) 세화종합사회복지관 후원물품 배분 자원봉사자 모집",
       "centName": "세화종합사회복지관",
@@ -61699,7 +62022,7 @@
       "areaName": "인천",
       "place": "복지관 및 기타장소",
       "reqCnt": "10",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-14",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -62032,7 +62355,7 @@
       "areaName": "인천",
       "place": "인천성모병원",
       "reqCnt": "30",
-      "partCnt": "11",
+      "partCnt": "13",
       "regDate": "2026-12-11",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -62097,28 +62420,6 @@
       "listingChanged": true,
       "activityMajorCode": "01",
       "activityMajorSource": "official"
-    },
-    {
-      "seq": "526891",
-      "title": "[인천] 브래덤병원  신년음악회 공연팀 자원봉사자모집",
-      "centName": "브래덤재활병원",
-      "reqName": "브래덤재활병원",
-      "centCode": "10000724",
-      "reqCode": "26000001",
-      "areaName": "인천",
-      "place": "브래덤재활병원",
-      "reqCnt": "0",
-      "partCnt": "1",
-      "regDate": "2026-12-09",
-      "actTypeName": "예술,문화향상 등",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=526891",
-      "activityMajorCode": "04",
-      "activityMajorSource": "mapping"
     },
     {
       "seq": "526832",
@@ -62200,9 +62501,9 @@
       "description": "1. 봉사일자 : 2026-12-03~2027-11-30\n2. 봉사장소 : 검단구 다함꼐 돌봄센터 5호점\n3. 봉사내용 : 초등 돌봄센터 아동돌봄 및 학습지원\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[인천] 인천광역시 검단구",
       "detailCheckedAt": "2026-12-05T03:17:12.266163+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526423",
@@ -62338,7 +62639,7 @@
       "areaName": "인천",
       "place": "부평구 굴포로 114, 3층 식당",
       "reqCnt": "0",
-      "partCnt": "3",
+      "partCnt": "4",
       "regDate": "2026-12-01",
       "actTypeName": "기타(지역사회봉사)",
       "termType": "2",
@@ -62356,9 +62657,9 @@
       "description": "안녕하세요. 부평구노인복지관입니다.\n우리 복지관에서 운영중인 청춘식당의 자원봉사자를 모집하고 있습니다.\n자원봉사자분들의 많은 관심과 참여를 부탁드립니다. 감사합니다.\n1. 봉사일시 : 평일 9시~2시(5h) ( 요일 선택, 주말 운영X )\n2. 봉사장소 : 부평구노인복지관 3층 청춘식당\n3. 모집인원 : 00명\n4. 신청자격 : 20세 이상\n5. 봉사내용 : 식재료 손질, 홀 청소, 배식, 설거지, 식당입구 안내 등 (봉사자마다 상이할 수 있습니다.)\n6. 문의사항 : 김수진 사회복지사 ( ☎070 - 4904 - 5098 )\n※ 5시간 활동 이후 점심식사 제공, 지하주차장 무료 이용\n※ 자원봉사 신청 후 기재된 연락처로 연락하여 참여 가능한 요일 및 일정 확정 필요\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[인천] 인천광역시 부평구",
       "detailCheckedAt": "2026-12-05T03:17:19.165395+09:00",
+      "listingChanged": true,
       "activityMajorCode": "04",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525978",
@@ -62389,6 +62690,28 @@
       "listingChanged": true,
       "activityMajorCode": "99",
       "activityMajorSource": "official"
+    },
+    {
+      "seq": "525975",
+      "title": "[재단법인 기빙플러스 인천갈산역점] 12월 자원봉사자 모집",
+      "centName": "재단법인 기빙플러스",
+      "reqName": "기빙플러스본부",
+      "centCode": "23000018",
+      "reqCode": "23000001",
+      "areaName": "인천",
+      "place": "기빙플러스 인천갈산역점",
+      "reqCnt": "0",
+      "partCnt": "2",
+      "regDate": "2026-11-25",
+      "actTypeName": "기타봉사",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=525975",
+      "activityMajorCode": "99",
+      "activityMajorSource": "mapping"
     },
     {
       "seq": "525775",
@@ -62959,7 +63282,7 @@
       "areaName": "인천",
       "place": "갈산복지관 2층 아름인도서관",
       "reqCnt": "3",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-11-18",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -62976,7 +63299,8 @@
       "detailRegion": "[인천] 인천광역시 부평구",
       "detailCheckedAt": "2026-11-30T00:27:37.538401+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "525352",
@@ -63937,9 +64261,9 @@
       "description": "도시락(밑반찬) 배달 봉사자를 모집합니다.\n○ 활동내용 : 어르신댁에 도시락(밑반찬) 배달\n○ 봉사장소 : 미추홀구 어르신댁 / 도보 or 센터 차량 이용\n○ 활동기간 : 매주 화요일 (가능하신 날짜만 참여하시면 됩니다.)\n○ 활동 시간: 10시30분~12시30분 (2시간)\n○ 활동방법 : 미추홀재가노인지원서비스센터(미추홀구 염창로97)에 방문하여 밑반찬을 수령 후 어르신댁에 전달\n○ 문 의 : 032-876-8182\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[인천] 인천광역시 미추홀구",
       "detailCheckedAt": "2026-11-30T00:28:46.422249+09:00",
+      "listingChanged": true,
       "activityMajorCode": "02",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "523012",
@@ -64968,7 +65292,7 @@
       "areaName": "인천",
       "place": "복지관 1층",
       "reqCnt": "5",
-      "partCnt": "4",
+      "partCnt": "5",
       "regDate": "2026-08-13",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "2",
@@ -64985,7 +65309,8 @@
       "detailRegion": "[인천] 인천광역시 미추홀구",
       "detailCheckedAt": "2026-11-30T00:29:40.414058+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "517921",
@@ -67151,7 +67476,7 @@
       "areaName": "인천",
       "place": "국제성모병원 내 봉사처",
       "reqCnt": "85",
-      "partCnt": "65",
+      "partCnt": "66",
       "regDate": "2026-01-26",
       "actTypeName": "업무보조",
       "termType": "1",
@@ -68621,9 +68946,9 @@
       "description": "인천 남동구 도림동에 위치한 드림팰리스요양원입니다.\n정원,옥상, 실내 환경 청소 도와주실 봉사자 모집합니다.\n1. 봉사시간 및 요일 : 9:00~18:00 평일, 주말(횟수, 요일 협의)\n*봉사자가 원하는 시간대 조절 가능\n2. 봉사내용 : 정원 잡초 정리, 실내 청소, 옥상 청소 등 요양원 환경청소\n3. 봉사문의 : 김효주 사회복지사\n4. 접수방법 : 전화접수(032-429-8000)\n*vms 접수 받지 않습니다. 요양원으로 전화주세요.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[인천] 인천광역시 남동구",
       "detailCheckedAt": "2026-11-30T00:32:54.758408+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "503101",
@@ -69587,35 +69912,6 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "482467",
-      "title": "[신흥장애인종합복지관] 복지관 식당 자원봉사자 모집",
-      "centName": "신흥장애인종합복지관",
-      "reqName": "신흥장애인종합복지관",
-      "centCode": "08000956",
-      "reqCode": "26000001",
-      "areaName": "인천",
-      "place": "복지관 3층 식당",
-      "reqCnt": "2",
-      "partCnt": "4",
-      "regDate": "2025-04-24",
-      "actTypeName": "기타(시설봉사)",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=482467",
-      "activityStart": "2026-01-01",
-      "activityEnd": "2026-12-31",
-      "recruitmentStart": "2026-01-01",
-      "recruitmentEnd": "2026-12-31",
-      "description": "[복지관 식당 봉사자 모집]\n- 일 시 : 12월 평일중 (30, 31일 제외), 오전 9시 30분 ~ 오후 1시 30분\n- 장 소 : 복지관 3층 식당\n- 내 용 : 식재료 정리, 배식 및 설거지, 식당 청소, 정리\n- 문 의 : 미래전략팀 (032-880-2422)\n온라인 신청 후 032-880-2422로 연락해주셔야 신청이 완료되오니, 반드시 전화 부탁드립니다!\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
-      "detailRegion": "[인천] 인천광역시 제물포구",
-      "detailCheckedAt": "2026-11-30T00:33:41.431808+09:00",
-      "activityMajorCode": "01",
-      "activityMajorSource": "official"
-    },
-    {
       "seq": "480409",
       "title": " 기초 학습지도 자원 봉사자 모집합니다",
       "centName": "해피아이지역아동센터",
@@ -70386,28 +70682,6 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "527098",
-      "title": "성탄절 선물같은 자원봉사 선생님 여기로 오세요!!【대전삼성요양원】",
-      "centName": "대전삼성요양원",
-      "reqName": "대전삼성요양원",
-      "centCode": "23000096",
-      "reqCode": "23000001",
-      "areaName": "대전",
-      "place": "대전삼성요양원",
-      "reqCnt": "2",
-      "partCnt": "2",
-      "regDate": "2026-12-11",
-      "actTypeName": "업무보조",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527098",
-      "activityMajorCode": "01",
-      "activityMajorSource": "mapping"
-    },
-    {
       "seq": "525541",
       "title": "★크리스마스★ 어린이 체험 시설 / 어린이 프로그램 운영 보조 모집",
       "centName": "대전광역시어린이회관",
@@ -70529,7 +70803,7 @@
       "areaName": "대전",
       "place": "둔산보라아파트 단지 내 ",
       "reqCnt": "20",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-09",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "1",
@@ -70593,7 +70867,7 @@
       "areaName": "대전",
       "place": "대전광역시어린이회관",
       "reqCnt": "10",
-      "partCnt": "6",
+      "partCnt": "7",
       "regDate": "2026-12-03",
       "actTypeName": "예술,문화향상 등",
       "termType": "2",
@@ -70636,6 +70910,26 @@
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=526747",
       "activityMajorCode": "01",
       "activityMajorSource": "mapping"
+    },
+    {
+      "seq": "527374",
+      "title": "[원동주야간보호센터] 어르신들께 이미용 서비스 도움을 주실 봉사자분을 모집합니다",
+      "centName": "원동주야간보호센터",
+      "reqName": "원동주야간보호센터",
+      "centCode": "23000804",
+      "reqCode": "23000001",
+      "areaName": "대전",
+      "place": "원동주야간보호센터",
+      "reqCnt": "0",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527374"
     },
     {
       "seq": "527365",
@@ -71193,9 +71487,9 @@
       "description": "☆★ 한파쉼터 운영 자원봉사자 ★☆\n대전기독교종합사회복지관에서는 지역사회 맞춤형 에너지 돌봄사업과 관련하여 한파쉼터를 운영합니다.\n12월 부터 매주 화목 13시 부터 17시까지 한파쉼터 운영을 도와주실 자원봉사자를 모집합니다.\n1. 일시 : 2026. 12. 01(화) ~ 2027. 02. 25.(목) 13시 ~ 17시 / 4명\n2. 내용 : 한파쉼터 운영 보조(건강 귀 마사지, 시각장애인 안마서비스 접수 및 운영 보조, 이용자 간식 지급 등)\n3. 장소 : 대전기독교종합사회복지관 3층 한파쉼터\n4. 문의 : 042-586-1500 / 지역조직팀 / 박충성 을 찾아 주세요!!!\n* 신청 후 복지관으로 반드시 연락 부탁드립니다!!!!\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[대전] 대전광역시 중구",
       "detailCheckedAt": "2026-11-30T00:34:51.444844+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525836",
@@ -71601,9 +71895,9 @@
       "description": "1. 봉사일자 : 2026-11-17~2026-12-31\n2. 봉사장소 : 인제노인요양원\n3. 봉사내용 : 요양원 업무보조\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[대전] 대전광역시 서구",
       "detailCheckedAt": "2026-11-30T00:35:16.905001+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525380",
@@ -74768,9 +75062,9 @@
       "description": "요리에 취미가 있으세요?\n음식으로 하는 봉사가 최고입니다.\n재료는 저희가 제공합니다.\n조리장으로 혹은 주방보조로 봉사에 참여하세요~\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[대전] 대전광역시 서구",
       "detailCheckedAt": "2026-11-30T00:37:58.693669+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "269634",
@@ -75084,6 +75378,28 @@
       "activityMajorSource": "mapping"
     },
     {
+      "seq": "527387",
+      "title": "공유라운지 온담 공간지킴이 봉사활동",
+      "centName": "울산화정종합사회복지관",
+      "reqName": "온담(공유공간)",
+      "centCode": "18000020",
+      "reqCode": "26000001",
+      "areaName": "울산",
+      "place": "울산 동구 옥류로 19 2층",
+      "reqCnt": "20",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "업무보조",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527387",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527165",
       "title": "한울타리노인돌봄지원플랫폼 사무  업무 보조",
       "centName": "한울타리노인돌봄지원플랫폼",
@@ -75261,7 +75577,7 @@
       "areaName": "울산",
       "place": "울산광역시노인복지관",
       "reqCnt": "1",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-11-30",
       "actTypeName": "기타봉사",
       "termType": "1",
@@ -75353,7 +75669,7 @@
       "areaName": "울산",
       "place": "비대면",
       "reqCnt": "10",
-      "partCnt": "17",
+      "partCnt": "18",
       "regDate": "2026-12-03",
       "actTypeName": "기타봉사",
       "termType": "2",
@@ -75425,9 +75741,9 @@
       "description": "중구종합사회복지관 결식아동 도시락 전달봉사자 모집\n[ 자차필요 ]\n**신청 후 꼭 전화주세요!\n장 소 : 울산광역시 중구 종가 3길 15, 2층 로비 대기\n시 간 : 오후 2시 30분 ~ 5시 (2시간 30분)\n내 용 : 중구 지역 결식아동 재가 도시락 배송 (태화, 반구·옥교, 태화 중 1코스)\n- 12월 중 평일 -\n[봉사 일정 조율 위한 전화 신청 필수]\n052-296-3161 / 자원봉사자 담당자 / 평일 9시~18시\n2~3인 1조로 활동하셔도 개인별 봉사 시간 등록드립니다.\n* 1회성, 정기봉사 모두 가능합니다\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[울산] 울산광역시 중구",
       "detailCheckedAt": "2026-12-05T03:17:59.748167+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526221",
@@ -79244,6 +79560,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527379",
+      "title": "[★나래울] 경계선지능 청소년 일상자립 프로젝트 활동보조",
+      "centName": "화성시나래울종합사회복지관",
+      "reqName": "화성시나래울종합사회복지관",
+      "centCode": "11000327",
+      "reqCode": "19000015",
+      "areaName": "경기",
+      "place": "화성시나래울종합사회복지관",
+      "reqCnt": "6",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527379",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "526952",
       "title": "오산종합사회복지관 배움놀이터, 어린이식당 자원봉사자 모집합니다. (1주차)",
       "centName": "오산종합사회복지관",
@@ -79394,7 +79732,7 @@
       "areaName": "경기",
       "place": "수원YWCA",
       "reqCnt": "20",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-17",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "2",
@@ -80202,6 +80540,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527376",
+      "title": "[★나래울] 해담은 놀이터 시설 관리 활동",
+      "centName": "화성시나래울종합사회복지관",
+      "reqName": "화성시나래울종합사회복지관",
+      "centCode": "11000327",
+      "reqCode": "19000015",
+      "areaName": "경기",
+      "place": "화성시나래울종합사회복지관",
+      "reqCnt": "3",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527376",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527241",
       "title": "[남양주시다산노인복지관] 2027년 상반기 교육프로그램 접수 운영 지원 자원봉사자 모집",
       "centName": "남양주시다산노인복지관",
@@ -80277,7 +80637,7 @@
       "areaName": "경기",
       "place": "안양아트센터 컨벤션홀",
       "reqCnt": "5",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-12-02",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -80548,6 +80908,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527395",
+      "title": "[하남시미사노인복지관] 재가어르신 도시락 배달 자원봉사자 모집",
+      "centName": "미사노인복지관",
+      "reqName": "미사노인복지관",
+      "centCode": "25000052",
+      "reqCode": "25000001",
+      "areaName": "경기",
+      "place": "하남시미사노인복지관",
+      "reqCnt": "2",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "사회활동지원(사회적응훈련,차량지원 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527395",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527355",
       "title": "[안산중앙요양병원] 12월 23일 이미용 봉사자를 모십니다",
       "centName": "안산중앙요양병원",
@@ -80765,7 +81147,7 @@
       "areaName": "경기",
       "place": "평택남부노인복지관 ",
       "reqCnt": "4",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-11-25",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -80829,6 +81211,28 @@
       "activityMajorSource": "mapping"
     },
     {
+      "seq": "527398",
+      "title": "[휴먼아시아] 비대면 아동복 나눔 캠페인 보조",
+      "centName": "사단법인 휴먼아시아",
+      "reqName": "사단법인 휴먼아시아",
+      "centCode": "12000637",
+      "reqCode": "13000001",
+      "areaName": "경기",
+      "place": "경기도 용인",
+      "reqCnt": "3",
+      "partCnt": "1",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타봉사",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "Y",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527398",
+      "activityMajorCode": "99",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527333",
       "title": "크리스마스 물품 포장",
       "centName": "수정노인종합복지관",
@@ -80882,7 +81286,7 @@
       "areaName": "경기",
       "place": "사회적협동조합 다우리",
       "reqCnt": "10",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-12-16",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -81139,28 +81543,6 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "520968",
-      "title": "12월 21일(월) 평택남부노인복지관 팥죽행사  사전준비  봉사자 모집",
-      "centName": "평택남부노인복지관",
-      "reqName": "평택남부노인복지관",
-      "centCode": "02000614",
-      "reqCode": "08000001",
-      "areaName": "경기",
-      "place": "평택남부노인복지관 4층 경로식당",
-      "reqCnt": "10",
-      "partCnt": "2",
-      "regDate": "2026-09-21",
-      "actTypeName": "각종행사보조(캠페인,바자회 등)",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=520968",
-      "activityMajorCode": "01",
-      "activityMajorSource": "mapping"
-    },
-    {
       "seq": "526820",
       "title": "[광명시가족센터] 아동대상 야외활동 프로그램 보조 ",
       "centName": "광명시 가족센터",
@@ -81170,7 +81552,7 @@
       "areaName": "경기",
       "place": "안산 자이언트Z",
       "reqCnt": "1",
-      "partCnt": "3",
+      "partCnt": "2",
       "regDate": "2026-12-08",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -81371,35 +81753,6 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "525258",
-      "title": "12.18(금) 14:00~18:00 헌혈의집 김포구래센터 헌혈자 안내",
-      "centName": "대한적십자사 인천광역시혈액원",
-      "reqName": "대한적십자사 인천혈액원 헌혈지원팀",
-      "centCode": "11001007",
-      "reqCode": "11000008",
-      "areaName": "경기",
-      "place": "헌혈의 집 김포구래센터",
-      "reqCnt": "1",
-      "partCnt": "0",
-      "regDate": "2026-11-16",
-      "actTypeName": "기타(지역사회봉사)",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=525258",
-      "activityStart": "2026-12-18",
-      "activityEnd": "2026-12-18",
-      "recruitmentStart": "2026-11-15",
-      "recruitmentEnd": "2026-12-18",
-      "description": "- 일 시 : 2026. 12.18(금) 14:00~18:00\n- 장 소 : 헌혈의집 김포구래센터\n- 봉사내용 : 헌혈자 안내 및 에스코트, 정리정돈 등 헌혈의집 운영 관리 보조\n- 신청하신 분들은 별도의 승인 확인 없어도 13시50분까지 헌혈의집 김포구래센터(경기 김포시 김포한강9로76번길 63 3층, 구래역 1번 출구. ☎031-986-3557)로 오시면 됩니다 :)\n- 평일 09:00~11:30 / 13:00~18:00 전화문의 가능(인천혈액원 문의 전화번호 ☎032-810-1371)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
-      "detailRegion": "[경기] 경기도 김포시",
-      "detailCheckedAt": "2026-11-30T00:42:02.452956+09:00",
-      "activityMajorCode": "04",
-      "activityMajorSource": "official"
-    },
-    {
       "seq": "525252",
       "title": "12.18(금) 10:00~14:00 헌혈의집 김포구래센터 헌혈자 안내",
       "centName": "대한적십자사 인천광역시혈액원",
@@ -81427,6 +81780,48 @@
       "detailCheckedAt": "2026-11-30T00:42:03.774057+09:00",
       "activityMajorCode": "04",
       "activityMajorSource": "official"
+    },
+    {
+      "seq": "527405",
+      "title": "[경기도사회복지협의회] 2027년 1월 업무보조 자원봉사자 모집",
+      "centName": "경기도사회복지협의회",
+      "reqName": "경기도사회복지협의회",
+      "centCode": "01000009",
+      "reqCode": "01000001",
+      "areaName": "경기",
+      "place": "경기도사회복지협의회 사무실",
+      "reqCnt": "10",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "업무보조",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527405",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
+      "seq": "527392",
+      "title": "\t[동탄어울림장애인주간보호센터] 1월 성인발달장애인 일상생활및프로그램 보조 자원봉사자 모집",
+      "centName": "동탄어울림장애인주간보호센터",
+      "reqName": "동탄어울림장애인주간보호센터",
+      "centCode": "24000550",
+      "reqCode": "25000001",
+      "areaName": "경기",
+      "place": "동탄어울림장애인주간보호센터",
+      "reqCnt": "20",
+      "partCnt": "2",
+      "regDate": "2026-12-17",
+      "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527392"
     },
     {
       "seq": "527360",
@@ -81695,7 +82090,7 @@
       "areaName": "경기",
       "place": "헌혈카페 영통점",
       "reqCnt": "0",
-      "partCnt": "18",
+      "partCnt": "19",
       "regDate": "2025-09-05",
       "actTypeName": "기타(지역사회봉사)",
       "termType": "2",
@@ -82114,7 +82509,7 @@
       "areaName": "경기",
       "place": "복지관",
       "reqCnt": "10",
-      "partCnt": "1",
+      "partCnt": "0",
       "regDate": "2026-12-02",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -82133,7 +82528,8 @@
       "detailRegion": "[경기] 경기도 고양시 덕양구",
       "detailCheckedAt": "2026-12-05T03:18:27.151724+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "526503",
@@ -82238,7 +82634,7 @@
       "areaName": "경기",
       "place": "경기도 군포시 일대",
       "reqCnt": "5",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-11-18",
       "actTypeName": "기타(재가봉사)",
       "termType": "1",
@@ -82255,7 +82651,8 @@
       "detailRegion": "[경기] 경기도 군포시",
       "detailCheckedAt": "2026-11-30T00:42:31.229200+09:00",
       "activityMajorCode": "02",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "504534",
@@ -82437,7 +82834,7 @@
       "areaName": "경기",
       "place": "비대면",
       "reqCnt": "2",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-10",
       "actTypeName": "정서지원(말벗,안부전화,상담 등)",
       "termType": "2",
@@ -82560,28 +82957,6 @@
       "activityMajorSource": "mapping"
     },
     {
-      "seq": "526849",
-      "title": "[고양시지축종합사회복지관]아동방학특강 수업 보조 봉사자 모집",
-      "centName": "고양시지축종합사회복지관",
-      "reqName": "고양시지축종합사회복지관 행복공동체팀",
-      "centCode": "22000251",
-      "reqCode": "22000003",
-      "areaName": "경기",
-      "place": "고양시지축종합사회복지관",
-      "reqCnt": "1",
-      "partCnt": "2",
-      "regDate": "2026-12-08",
-      "actTypeName": "업무보조",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=526849",
-      "activityMajorCode": "01",
-      "activityMajorSource": "mapping"
-    },
-    {
       "seq": "526800",
       "title": "[구세군와동지역아동센터] 초,중학생 학습지도 자원봉사자 모집",
       "centName": "구세군와동지역아동센타",
@@ -82613,7 +82988,7 @@
       "areaName": "경기",
       "place": "수원시다함께돌봄센터6호점",
       "reqCnt": "10",
-      "partCnt": "5",
+      "partCnt": "6",
       "regDate": "2026-12-07",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "2",
@@ -82852,7 +83227,7 @@
       "areaName": "경기",
       "place": "능실종합사회복지관 2층 생활체육실",
       "reqCnt": "2",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-11-13",
       "actTypeName": "업무보조",
       "termType": "1",
@@ -82869,7 +83244,8 @@
       "detailRegion": "[경기] 경기도 수원시 권선구",
       "detailCheckedAt": "2026-11-30T00:43:12.161515+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "526601",
@@ -82899,9 +83275,9 @@
       "description": "1. 봉사일자 : 2026-12-03~2027-03-31\n2. 봉사장소 : 사랑요양원\n3. 봉사내용 : 시설환경봉사\n4. 봉사업무 : -요양원 내 어르신 활동보조 및 환경정리\n-요양원 외부 시설정리\n*기관 상황을 고려하여 봉사일을 조정 예정이오니 신청 후 전화 상담바랍니다.\nTEL: 031)682.7600\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 평택시",
       "detailCheckedAt": "2026-12-05T03:18:59.693492+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526564",
@@ -83870,9 +84246,9 @@
       "description": "12월 자원봉사자 모집\n(2027년 1월 모집글은 12월 마지막 주에 게시 됩니다)\n저희는 장애인 직업재활시설(보호작업장)로 직업능력이 낮은 장애인의 근로활동을 지원하는 사회복지시설입니다.\n이용자는 성인 발달장애인입니다.\n이용자와 함께 단순 조립활동에 참여할 봉사자를 모집합니다.\n1. 기간: 평일\n2. 시간: 이용자 근무시간인 9~13시 중에서, 가능한 시간대로 2시간 이상 가능\n전일제 봉사를 원할 시 9~16시까지 가능합니다.(상담시 요청하세요.)\n3. 장소: 행복을만드는집(수원시 영통구 신원로 88, 103동 402호) - 수인선 망포역 4번출구 도보 10분\n4. 내용: 작업지원(소형 전자제품 조립, 쇼팽백 조립, 스티커 부착 등 단순작업)\n5. 복장: 편한옷(양말은 꼭 신어주시고 민소매는 지양 부탁듣립니다. 너무 짧지 않은 반바지는 가능합니다.)\n6. 신청 및 문의: VMS 신청 후 담당자에게 문의\n* 같은 작업을 반복하는 것이라 처음이 제일 어렵습니다.\n혼자오기 두려운 분은 친구랑 오세요.\n* 자리에 앉아서 하는 반복작업, 및 서서 일하는 작업 위주라 외향인들에게 지친 내향인들이 좋아할 일입니다.\n말을 많이 하고 싶지 않은 생존형 내향인에게 잘 맞습니다.\n소통은 하기 싫지만 자원봉사는 하고 싶은 분, 또는 해야 되는 분들 환영합니다~^^\n지역사회를 위해 자발적으로 봉사에 참여하시려는 분들 진심으로 감사드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 수원시",
       "detailCheckedAt": "2026-11-30T00:44:00.059525+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525648",
@@ -84667,9 +85043,9 @@
       "description": "1. 봉사일자 : 2026-12-01 ~ 2027-12-31(날짜 무관, 지속적으로 가능하십니다.)\n2. 봉사장소 : 푸른지역아동센터(경기도 안산시 단원구 지곡로2길 10, 2층)\n3. 봉사내용 : 초등 및 중학생 학습지도\n초등학생 학습지도 봉사자 모집합니다.\n학습봉사 경험이 있는 분, 중학생 학습지도까지 같이 가능하신 분 우대합니다.\n우리 센터는 지역적 특성 상 고려인 아동이 많습니다.\n한국말이 잘 되지 않는 아동이 대부분이라는 점 참고 부탁드립니다.\n아이들을 사랑하고 장기적으로 봉사 가능하신 분이 오셨으면 좋겠습니다.\n월~금 14:00 ~ 19:00\n(요일 및 시간 조정 가능합니다. ^^)\n(신청 후 3일이 지나도 소식이 없다면 아래 담당자 연락처로 전화/문자 부탁드립니다.)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 안산시",
       "detailCheckedAt": "2026-11-30T00:44:35.646105+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "481252",
@@ -84823,9 +85199,9 @@
       "description": "O 안산시장애인주간보호시설 자원봉사자 모집 안내\n안산시장애인주간보호시설은 사회복지법인 밀알복지재단이 안산시로부터 위탁받아 운영하는 장애인 주간보호시설입니다. 뇌병변 장애로 일상생활에 도움이 필요한 이용인을 대상으로, 낮 시간 동안 의미 있는 보호와 다양한 활동 서비스를 제공하며 이용인의 권리 향상, 자립, 사회통합 실현을 위해 노력하고 있습니다. 이용인과 따뜻한 하루를 함께 만들어갈 자원봉사자를 모집합니다.\nO 기관 위치\n경기도 안산시 단원구 원초로 80, 안산시장애인주간보호시설(안산시장애인복지관 및 안산시민시장 인근)\nO 자원봉사 활동 내용\n뇌병변 장애인 일상생활 지원(프로그램 활동 지원, 식사 및 간식 지원, 개인별활동 지원 등)\nO 자원봉사 활동 문의\n월요일 ~ 금요일 (주말·공휴일 제외) // 10:00 ~ 17:00 중 사전 협의 후 조정 가능\nO 자원봉사 활동 문의\n휴대전화: 031)418-9863// 담당자: 문선영 팀장/ 사회복지사\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 안산시 단원구",
       "detailCheckedAt": "2026-12-05T03:19:29.858711+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526016",
@@ -84983,7 +85359,7 @@
       "areaName": "경기",
       "place": "행복요양원내",
       "reqCnt": "2",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2023-04-18",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "2",
@@ -85000,7 +85376,8 @@
       "detailRegion": "[경기] 경기도 시흥시",
       "detailCheckedAt": "2026-11-30T00:44:56.490569+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "526126",
@@ -85042,7 +85419,7 @@
       "areaName": "경기",
       "place": "한마음혈액원 헌혈카페 안산점 ",
       "reqCnt": "99",
-      "partCnt": "38",
+      "partCnt": "39",
       "regDate": "2026-04-02",
       "actTypeName": "기타(지역사회봉사)",
       "termType": "2",
@@ -85263,9 +85640,9 @@
       "description": "[팔달노인복지관 - 사무행정 보조 봉사자 모집]\n*활동기간: 연중 (요일&시간 협의 가능)\n*활동주기: 정기/비정기 선택 가능\n*활동처: 팔달노인복지관\n*모집대상: 성인\n*문의: 김정란 사회복지사(070-8874-2051)\n*평일09:00~18:00 문의 가능 / 주말&공휴일 휴무\n*VMS 신청시 위 문의 번호로 유선 연락 필수\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 수원시",
       "detailCheckedAt": "2026-11-30T00:45:10.160600+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525377",
@@ -85555,9 +85932,9 @@
       "description": "[ 2026. 청년 심리극 기획활동 ]\n- 일시: 2026. 11. 20.(금) ~ 12. 18.(금) 18:30~20:00, 매주 금요일 총 5회기\n- 장소: 성남시청소년상담복지센터 4층 온화실(성남시청 버스정류장 하차, 금담빌딩 4층)\n- 대상: 심리극에 관심있는 만19~34세 청년 10명\n- 내용: 심리극 개념이해, 개인 및 집단 내의 감정표현, 심리극 내용 기획 및 리허설 등\n- 강사: 중원유스센터 파인 대학생심리지원단 임원진 2명(심리극 공연 진행 유경험)\n- 혜택: VMS 봉사시간\n- 문의: 성남시청소년상담복지센터 상담지원팀 031-729-9131\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 성남시 중원구",
       "detailCheckedAt": "2026-11-30T00:45:27.971621+09:00",
+      "listingChanged": true,
       "activityMajorCode": "03",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525616",
@@ -85715,7 +86092,7 @@
       "areaName": "경기",
       "place": "안산시와동종합사회복지관",
       "reqCnt": "4",
-      "partCnt": "3",
+      "partCnt": "4",
       "regDate": "2026-11-19",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -85732,7 +86109,8 @@
       "detailRegion": "[경기] 경기도 안산시",
       "detailCheckedAt": "2026-11-30T00:45:38.903907+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "525546",
@@ -86213,7 +86591,7 @@
       "areaName": "경기",
       "place": "삼성전기 수원, 세종, 부산 사업",
       "reqCnt": "200",
-      "partCnt": "59",
+      "partCnt": "60",
       "regDate": "2026-11-02",
       "actTypeName": "기타(지역사회봉사)",
       "termType": "2",
@@ -86331,7 +86709,7 @@
       "areaName": "경기",
       "place": "가톨릭대학교 부천성모병원",
       "reqCnt": "100",
-      "partCnt": "17",
+      "partCnt": "18",
       "regDate": "2026-11-05",
       "actTypeName": "기타봉사",
       "termType": "1",
@@ -86878,7 +87256,7 @@
       "areaName": "경기",
       "place": "헌혈카페 시흥배곧점",
       "reqCnt": "100",
-      "partCnt": "11",
+      "partCnt": "12",
       "regDate": "2026-10-31",
       "actTypeName": "기타(지역사회봉사)",
       "termType": "2",
@@ -87072,9 +87450,9 @@
       "description": "안녕하세요\n칠석의료재단 사랑의병원에서 정기적으로 봉사하실 자원봉자사를 모집합니다.\n1. 자격요건\n- 연령: 성인 (대학생 가능하며, 성별 무관)\n- 활동: 1개월 이상 봉사 가능한 분\n※ 봉사참여일수는 면담 시 협의 가능\n※ 본원 내원객 및 환자에게 친절한 응대가 가능한 분\n2. 활동내용\n- 병원 키오스크 접수 수납 보조\n- 거동이 불편하거나 연로한 내원객 및 환자 진료 동행\n- 휠체어 대여 서비스 보조\n- 원내 위치 안내\n- 건강증진센터 내원객 문진표 작성 보조\n3. 활동시간\n- 평일: 월요일~금요일 (오전 09:00~13:00 / 오후 13:00~17:00)\n- 주말: 토요일 (오전 09:00~13:00)\n4. 신청방법\n- 담당자(031-8084-0916,0907) 유선 문의 후 내방하여 면담 실시 (요일 및 시간은 내방 면담 시 조율가능)\n- 면담 실시 후, 봉사활동협의날짜 vms로 신청\n5. 문의사항\n- 칠석의료재단 사랑의병원 의료사회복지팀 031-8084-0916, 0907\n6. 기타사항\n- 자원봉사실적 인정, 봉사인증서 발급 가능\n많은 참여 부탁드립니다.\n감사합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 안산시 상록구",
       "detailCheckedAt": "2026-11-30T00:47:14.634366+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "523594",
@@ -87174,7 +87552,7 @@
       "areaName": "경기",
       "place": "판교종합사회복지관 갤러리카페",
       "reqCnt": "5",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-10-23",
       "actTypeName": "사회활동지원(사회적응훈련,차량지원 등)",
       "termType": "1",
@@ -87307,9 +87685,9 @@
       "description": "* 활동일시: 2026년 10월 22일~(방문가능한 시간, 최소 2시간 이상) 단기봉사 가능\n(매월: 월~금 중 / 시간: 09:00~18:00) *공휴일 제외\n* 장 소: 경기도시각장애인도서관(경기도 수원시 팔달구 수성로 157번길 27-4, 3층 도서관)\n* 내 용: 대체자료 제작, 교열 작업 및 점자도서관 제반 업무\n* 모집인원: 총 00명 (제한없음)\n* 문의전화: 점자도서관 염혜빈 사회복지사(031-213-7722(내선211))\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도",
       "detailCheckedAt": "2026-11-30T00:47:29.871346+09:00",
+      "listingChanged": true,
       "activityMajorCode": "99",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "523425",
@@ -87424,9 +87802,9 @@
       "description": "[정기] 병동 성인 미술 프로그램 보조 봉사자 모집\n안녕하세요. 한서중앙병원입니다.\n보호병동 내 환자분들의 정서적 안정과 즐거운 병동 생활을 돕기 위해 미술 프로그램 보조 봉사자를 모집합니다.\n미술 활동에 관심이 있고, 따뜻한 마음으로 환자분들과 함께해 주실 분들의 많은 관심과 참여 부탁드립니다.\n*봉사 활동 안내*\n활동 내용: 보호병동 내 미술 프로그램 진행 보조\n활동 일시: 매주 수요일 14:00-15:00 (1명), 15:00-16:00 (1명)\n모집 인원: 총 2명\n여성병동: 오후 2시 ~ 3시 (1명)\n남성병동: 오후 3시 ~ 5시 (1명)\n활동 장소: 한서중앙병원 보호병동\n문의: 우민영 사회복지사 (070-4818-2360)\n미술 프로그램은 사회복지사 선생님께서 주도적으로 진행하시므로, 미술 프로그램 보조 경험이 없더라도 부담 없이 참여하실 수 있습니다.\n* 이런 분을 환영합니다!*\n환자분들을 존중하는 마음으로 소통할 수 있는 분\n책임감을 가지고 정해진 일정에 꾸준히 참여할 수 있는 분\n일회성 참여보다는 지속적으로 함께하며 의미 있는 관계를 쌓아 가고 싶은 분\n환자분들과의 꾸준한 만남을 통해 더욱 의미 있는 활동을 만들어 가고자 하오니, 장기적으로 정기 봉사에 참여하실 수 있는 분들의 많은 지원을 기다립니다.\n감사합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 의정부시",
       "detailCheckedAt": "2026-11-30T00:47:36.671847+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "521911",
@@ -87628,9 +88006,9 @@
       "description": "응급안전안심서비스 대상자에게 전화안전확인 및 확인 내용 입력하는 자원봉사자를 모집합니다.\n1. 모집 조건\n1) 컴퓨터 활용 가능자(한글, 엑셀)\n2) 상담업무 가능자(전화 상담)\n3) 주 1회 10:00~ 12:00(2시간) 또는 14:00~16:00(2시간)\n2. 활동 내용\n- 김포시북부노인복지관 방문하여 응급안전안심서비스 대상자 안부확인(전화상담) 및 전산입력 작업\n※ 봉사활동 일정 및 시간 조율 협의 가능\n3. 문의\n- 차규진 사회복지사(070-4953-3887)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 김포시",
       "detailCheckedAt": "2026-11-30T00:47:49.036014+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "522430",
@@ -87933,7 +88311,7 @@
       "areaName": "경기",
       "place": "범안종합사회복지관 분관",
       "reqCnt": "10",
-      "partCnt": "2",
+      "partCnt": "1",
       "regDate": "2026-09-08",
       "actTypeName": "정서지원(말벗,안부전화,상담 등)",
       "termType": "1",
@@ -88097,9 +88475,9 @@
       "description": "1. 봉사일자: 2026. 10. 2. ~ 12. 31. (기간 협의 가능)\n2. 봉사장소: 가나안근로복지관\n3. 봉사내용: 장애인직업재활시설~시설, 전문, 기타봉사\n가. 근로사원 직업재활(직무기능향상)지원\n나. 외부활동 지원(나들이 등)\n다. 기타 복지관에서 필요로하는 업무지원(시설 관리 등)\n라. 봉사자의 역량강화를 위하여 희망하는 활동 협의 후 지원 가능(ex- 메이크업 교실, 미술 활동 등)\n4. 참고사항: 봉사시간 09:00 ~ 15:30 내 협의 가능하며, 주말 봉사는 불가능/점심시간 11:40 ~ 12:40\n5. 문의사항: 070-8656-3430(나한국 직업훈련교사)\n**장기 및 단기 자원봉사 가능합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 성남시",
       "detailCheckedAt": "2026-11-30T00:48:19.201071+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "522659",
@@ -88215,9 +88593,9 @@
       "description": "재능봉사자(전문봉사자) 모집\n여러분의 전문성과 재능이 이용인의 새로운 경험으로 이어집니다.\n동탄어울림장애인주간보호센터에서는 성인발달장애인의 다양한 활동과 경험을 지원해 주실 **재능봉사자(전문봉사자)**를 모집합니다.\n모집 분야\n음악·악기·노래 등 음악활동\n미술·공예 등 문화예술활동\n체육·운동 등 신체활동\n요리·생활기술 등 교육활동\n농촌·역사·문화 등 체험활동\n기타 전문적인 재능을 활용한 활동\n활동 내용\n센터 이용인과 함께 자신의 전문성과 재능을 나누며 다양한 활동과 새로운 경험을 지원합니다.\n모집 대상\n자신의 전문적인 재능과 경험을 나누고 싶은 개인 및 단체\n활동 장소\n동탄어울림장애인주간보호센터 및 지역사회\n활동 안내\n○ 활동일시 : 봉사자(단체)와 협의 후 결정\n○ 기타사항 : 봉사활동 종료 후 VMS 봉사실적 등록\n※ 신청 전 담당자와 활동일정 및 활동내용을 협의해 주시기 바랍니다.\n여러분의 전문성과 따뜻한 마음으로\n이용인에게 새로운 배움과 즐거운 경험을 선물해 주세요.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 화성시",
       "detailCheckedAt": "2026-11-30T00:48:24.734495+09:00",
+      "listingChanged": true,
       "activityMajorCode": "03",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "521685",
@@ -88274,9 +88652,9 @@
       "description": "※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 광명시",
       "detailCheckedAt": "2026-11-30T00:48:27.570502+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "521598",
@@ -88288,7 +88666,7 @@
       "areaName": "경기",
       "place": "중원노인종합복지관 ",
       "reqCnt": "50",
-      "partCnt": "7",
+      "partCnt": "8",
       "regDate": "2026-09-30",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "1",
@@ -89004,9 +89382,9 @@
       "description": "[위례어울림종합사회복지관] 어울림카페 봉사자 모집\n1. 봉사기간 : 2월 23일(월)~12월 31일(목)\n2. 봉사시간 : 09:00~12:00 or 12:00~16:00 ( 요일 선택 가능 ex.월,수,금 12-16 )\n※ 요일 및 시간, 횟수는 조정 가능하오니 아래 전화로 연락주시면 안내해드리겠습니다!\n3. 봉사장소 : 위례어울림종합사회복지관 5층 어울림카페\n4. 모집인원 : 총 4명 ★보건증 소지 및 발급 필수\n5. 활동내용 : 커피 및 음료 제조/응대 등\n※ 자원봉사자 신청 후, 담당자 개별 연락 예정\n문의 : 070-4416-7612(기획운영팀)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 성남시",
       "detailCheckedAt": "2026-11-30T00:49:08.787188+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "509025",
@@ -89561,9 +89939,9 @@
       "description": "1. 활동내용 : 영유아보육 보조, 수업준비 등\n2. 활동시간 : 주 1회, 요일 및 시간 조정 가능 (10:00~13:00 또는 13:00~18:00 사이 선택하거나 봉사자가 활동하고 싶은 시간 가능)\n3. 활동장소 : 성남삼성어린이집 내 보육실, 교사실\n4. 활동기간 : 2026년 9월 ~ 조정 가능\n5. 모집대상 : 관련학과(유아교육, 아동학과, 보육학과, 아동복지, 특수교육, 사회복지학과 등) 우대, 타 전공생 환영\n<기타사항>\n- 사전 OT실시, VMS(사회복지봉사활동인증관리) 등록 및 확인서 발행\n- 기관주소 : 경기도 성남시 수정구 수정로 217번길 5 (태평4동 7339-9번지) 성남삼성어린이집\n- 담 당 자 : 사회복지사 (☏031-722-1815)\n* VMS에 신청해주시면 담당사회복지사가 확인 후 연락드립니다.\n* 주말, 법정 공휴일은 운영하지 않습니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 성남시",
       "detailCheckedAt": "2026-11-30T00:49:45.047994+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "519274",
@@ -89649,9 +90027,9 @@
       "description": "상생누리직업재활센터에서는 성인 발달장애인의 직업재활 및 작업활동을 지원하기 위한 자원봉사자를 모집합니다.\n활동내용\n임가공 작업 보조\n작업물품 분류 및 정리\n이용인 작업활동 보조\n작업장 환경정리\n활동장소\n상생누리직업재활센터\n활동대상\n성인 발달장애인\n활동시간\n평일 09:00~18:00 중 협의\n기타사항\n봉사활동 시작 전 담당자의 안내 후 활동합니다.\n활동일정 및 시간은 기관 사정에 따라 조정될 수 있습니다.\n봉사활동 실적은 실제 활동시간을 기준으로 VMS에 등록됩니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 광명시",
       "detailCheckedAt": "2026-11-30T00:49:49.279900+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "519093",
@@ -89692,7 +90070,7 @@
       "areaName": "경기",
       "place": "한서중앙병원",
       "reqCnt": "5",
-      "partCnt": "4",
+      "partCnt": "5",
       "regDate": "2026-08-24",
       "actTypeName": "기타봉사",
       "termType": "1",
@@ -89709,7 +90087,8 @@
       "detailRegion": "[경기] 경기도 의정부시",
       "detailCheckedAt": "2026-11-30T00:49:53.521009+09:00",
       "activityMajorCode": "99",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "518346",
@@ -90521,9 +90900,9 @@
       "description": "화성시동탄아르딤복지관에서 '그룹특수체육' 보조 자원봉사자를 모집합니다.\n1. 봉사일자 : 2026. 8. ~ 12 / 수(15:40~16:50)\n(요일 협의 가능)\n2. 봉사장소 : 화성시동탄아르딤복지관\n- 주소: 경기도 화성시 동탄대로10길 17-12\n3. 봉사대상 : 장애인\n4. 봉사내용: 그룹특수체육(초등학생) 프로그램 보조 지원\n5. 모집인원: 1명(각 요일별)\n6. 자격요건: 장애인 대상 봉사 경험자 우대\n7. 문의: 지역연계팀 양은서(031-8077-0822)\n*봉사신청 후 위 연락처로 꼭 전화주셔서 봉사확정여부를 확인해주세요\n*확정여부 미확인 시 봉사활동참여가 어렵습니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 화성시",
       "detailCheckedAt": "2026-11-30T00:50:37.847170+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "518100",
@@ -90638,9 +91017,9 @@
       "description": "화성시동탄아르딤복지관에서 '그룹수중운동' 보조 자원봉사자를 모집합니다.\n1. 봉사일자 : 2026. 8. ~ 12 / 매주 월요일 13:10~15:30\n2. 봉사장소 : 화성시동탄아르딤복지관\n- 주소: 경기도 화성시 동탄대로10길 17-12\n3. 봉사대상 : 장애인\n4. 봉사내용: 그룹수중운동 프로그램 운영 지원(장애인 대상 봉사 경험자 우대)\n5. 모집인원: 1명\n6. 문의: 지역연계팀 양은서(031-8077-0822)\n*봉사신청 후 위 연락처로 꼭 전화주셔서 봉사확정여부를 확인해주세요\n*확정여부 미확인 시 봉사활동참여가 어렵습니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 화성시",
       "detailCheckedAt": "2026-11-30T00:50:43.446304+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "518079",
@@ -91823,7 +92202,7 @@
       "areaName": "경기",
       "place": "화성시남부종합사회복지관 봉담센터",
       "reqCnt": "1",
-      "partCnt": "1",
+      "partCnt": "0",
       "regDate": "2026-07-29",
       "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
       "termType": "1",
@@ -91839,9 +92218,9 @@
       "description": "1. 봉사일자: 2026. 8. ~ 12.(매주 수요일) / 13:00 ~ 14:00(1시간)\n2. 봉사장소: 화성시남부종합사회복지관 봉담센터 및 전달 당사자 가정\n3. 봉사내용: 밑반찬 전달 및 건강 모니터링\n4. 봉사활동: 단지내 당사자 자택에 방문하여 밑반찬 전달하며 안부 확인\n5. 비 고\n- 식사 별도 제공하지 않음\n- 별도의 안내연락을 받은 봉사자에 한하여 봉사활동 가능(신청 승인 대상만 가능)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 화성시",
       "detailCheckedAt": "2026-11-30T00:51:42.491063+09:00",
+      "listingChanged": true,
       "activityMajorCode": "02",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "516670",
@@ -92203,7 +92582,7 @@
       "areaName": "경기",
       "place": "복지관 반달식당",
       "reqCnt": "0",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-07-22",
       "actTypeName": "기타(시설봉사)",
       "termType": "1",
@@ -92220,7 +92599,8 @@
       "detailRegion": "[경기] 경기도 수원시 영통구",
       "detailCheckedAt": "2026-11-30T00:52:01.522292+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "516136",
@@ -92261,7 +92641,7 @@
       "areaName": "경기",
       "place": "개별장소(PC사용가능장소)",
       "reqCnt": "15",
-      "partCnt": "12",
+      "partCnt": "11",
       "regDate": "2026-07-21",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -92278,7 +92658,8 @@
       "detailRegion": "[경기] 경기도 파주시",
       "detailCheckedAt": "2026-11-30T00:52:04.252171+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "515886",
@@ -93559,9 +93940,9 @@
       "description": "1. 봉사일자 : 2026-06-22~2026-12-31\n2. 봉사장소 : 참좋은 지역아동센터\n3. 봉사내용 : 아동 학습지도 및 놀이 지도\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 수원시 권선구",
       "detailCheckedAt": "2026-11-30T00:53:14.978103+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "514079",
@@ -96407,7 +96788,7 @@
       "areaName": "경기",
       "place": "중앙대학교광명병원 내",
       "reqCnt": "100",
-      "partCnt": "112",
+      "partCnt": "117",
       "regDate": "2026-04-16",
       "actTypeName": "업무보조",
       "termType": "1",
@@ -96519,9 +96900,9 @@
       "description": "○ 활동 내용 : 주간재활 프로그램 활동보조\n○ 활동 방법 : 참여자 분들의 취미여가활동, 건강지원활동, 자립지원활동, 교육 등의 전반적인 주간재활 프로그램이며 주제는 참여자 분들의 욕구에 따라 달라질 수 있습니다.\n○ 활동 장소 : 화성시정신건강복지센터 마도분소\n- 주소 : 경기도 화성시 만세구 마도면 마도북로 389, 마도보건지소 2층 프로그램실\n○ 활동 기간 : 매주 수, 목 09:30~15:00(일정 및 시간 조정 가능, 최소 주 1회 이상)\n○ 모집 대상 : 정신보건에 관심 있는 대학생 또는 성인, 최소 2개월 이상 참여 가능자\n○ 자원봉사 문의 안내 : 화성시정신건강복지센터 사례지원사업 3팀 박진희(070-4331-5500)\n- 온라인(VMS) 신청 시 유선으로 확인 부탁드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 화성시",
       "detailCheckedAt": "2026-11-30T00:56:06.419869+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "509030",
@@ -97032,7 +97413,7 @@
       "areaName": "경기",
       "place": "운정다누림장애인복지관",
       "reqCnt": "2",
-      "partCnt": "15",
+      "partCnt": "16",
       "regDate": "2026-04-01",
       "actTypeName": "업무보조",
       "termType": "1",
@@ -99568,9 +99949,9 @@
       "description": "( 우리동네 환경지킴이 ) 활동에 참여할 활동가를 모십니다.\n- 활동가님의 활동으로 동네가 깨끗해지니 마음도 가볍고 환경문제개선에 동참하니 뿌듯한 활동입니다.\n많은 관심과 참여 부탁드립니다.\n1. 활동일정 : 2026년 ~\n2. 활동장소 : 내가 살고 있는 지역사회 (수원시)\n3. 활동내용\n- 가족, 친구, 이웃이 함께 팀을 이뤄 함께 해도 좋아요.(혼자활동해도 괜찮습니다.)\n- 지원해준 쓰레기 봉투(5L~10L)에 쓰레기를 모아주세요.\n- 쓰레기 양, 활동 시간, 봉사활동을 인증할수 있도록 사진으로 남겨주세요.\n4. 활동대상 : 누구나 참여가 가능\n5. 활동일정 : 정해진 일정이 없습니다. 편한시간, 요일에 활동하시며, 월 2회이상 꾸준히 함께 하실분 모십니다.\n6. 봉사실적 : VMS 사회복지자원봉사 인증관리에 활동한 시간만큼 인정됩니다.\n7. 신청접수 : 시스템 신청 후 꼭 전화접수 ( 070-4297-9404 / 김미연 과장 )\n- 시스템 신청 후 꼭연락주셔야 신청이 완료됩니다. 본인의 의지와 의사가 중요합니다. 하고자 하시는 분들은 연락 꼭~ 부탁드립니다.\n(본인이 아닌 부모님께서 대신 신청하는 청소년들은 접수 한것도 모른다고 합니다.)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 수원시",
       "detailCheckedAt": "2026-11-30T00:58:51.330417+09:00",
+      "listingChanged": true,
       "activityMajorCode": "04",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "504656",
@@ -99986,7 +100367,7 @@
       "areaName": "경기",
       "place": "신천연합병원 건강증진센터 2층",
       "reqCnt": "10",
-      "partCnt": "21",
+      "partCnt": "22",
       "regDate": "2026-02-02",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -100005,7 +100386,8 @@
       "detailRegion": "[경기] 경기도 시흥시",
       "detailCheckedAt": "2026-11-30T00:59:26.786910+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "503941",
@@ -100379,9 +100761,9 @@
       "description": "요양원에서 이미용 봉사자를 모집합니다.\n약 190여 명의 어르신이 생활하고 계신 요양원으로, 매달 또는 격달로 주중 하루 방문하여 이미용 봉사를 해주실 분을 찾고 있습니다.\n일정과 시간은 협의 가능하며, 개인 및 단체 봉사자 모두 환영합니다.\n부담 갖지 마시고 편하게 연락 주세요^^\n- 일정: 매월 또는 격월 / 주중 하루\n- 장소: 경기도 군포시 고산로 589, 서울특별시립 노인전문요양원(군포문화예술회관과 남천병원 사이)\n문의: 031-390-1023 / 강유진 사회복지사\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 군포시",
       "detailCheckedAt": "2026-11-30T00:59:46.107017+09:00",
+      "listingChanged": true,
       "activityMajorCode": "02",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "501298",
@@ -100784,9 +101166,9 @@
       "description": "마실장애인지원센터에서 성인 발달장애인의 욕구에 기반한 프로그램 및 지역사회 기반 활동을 지원할 자원봉사자를 모집합니다.\n1. 활동일시 : 월~금요일 오전 10시~오후 4시\n※ 활동 요일과 시간은 협의 가능합니다.\n2. 프로그램 : 토탈공예, 수공예, 신체활동, 운동, 산책, 지역사회 탐방 등\n3. 활동내용 : 성인 발달장애인 프로그램 활동 지원, 관외 프로그램 시 안전 지도, 환경정리, 청소 및 주방 급식 보조 등\n4. 모집대상 : 대학생, 주부, 직장인, 기업체 단체 팀 등\n5. 모집인원 : 일 2~3명\n※ 참고사항\n1. 봉사활동 신청 후 담당자에게 꼭 전화해 주세요.\n- 연락처: 031-216-9993 (양재희 실장)\n- 상담시간: 평일 9시~18시(12시~13시 점심시간 제외)\n2. 상황에 따라 활동 변경 또는 취소될 수 있습니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 용인시 기흥구",
       "detailCheckedAt": "2026-11-30T01:00:13.356347+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "502548",
@@ -101345,9 +101727,9 @@
       "description": "1. 봉사일자 : 2026-01-26~2026-12-31\n2. 봉사장소 : 효드림실버케어요양원 및 외부병원\n3. 봉사내용 : 시설환경개선\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 용인시 처인구",
       "detailCheckedAt": "2026-11-30T01:00:39.306119+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "502803",
@@ -101471,9 +101853,9 @@
       "description": "화성시동탄아르딤장애인주간보호센터에서 이용자의 일상생활 및 프로그램을 지원할 수 있는 정기/비정기 자원봉사자를 모집합니다.\n[봉사관련 내용]\n○ 모집유형\n- 정기/비정기 자원봉사자\n- 장애인 일상생활 및 프로그램 지원\n○ 봉사대상\n- 센터 이용 성인 중증장애인\n○ 모집분야\n- 일상생활지원, 프로그램지원, 정서지원, 산책지원 등\n○ 자원봉사 일정\n- 일시 : 정기 봉사 가능한 요일 및 시간 협의(주중 10시~16시 가능한 일시 협의)\n- 장소 : 경기도 화성시 동탄대로 10길 17-12(산척동) 화성시동탄아르딤장애인주간보호센터 L, 3층\n○ 봉사요건\n- 중증장애인 돌봄 경험자, 사회복지 관련 경험자, 이외에 장애인 관련 프로그램 참여 경험자, 만 19세 이상\n[기타사항]\n*봉사신청 후 위 연락처로 꼭 전화주셔서 봉사확정여부를 확인 부탁드립니다.\n- 이용자를 위해 센터와 함께할 수 있는 정기자원봉사자를 모집합니다.\n- 봉사장소는 위에 명시되어 있는 장소입니다.\n- 추가 궁금한 사항은 언제든 문의해주시면 답변드리겠습니다.\n[문의]\n주간보호센터 전병민 사회재활교사\n031-8077-0864\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 화성시",
       "detailCheckedAt": "2026-11-30T01:00:44.813637+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "502393",
@@ -102759,7 +103141,7 @@
       "areaName": "경기",
       "place": "군포시장애인보호작업장",
       "reqCnt": "20",
-      "partCnt": "8",
+      "partCnt": "9",
       "regDate": "2026-03-24",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -102778,7 +103160,8 @@
       "detailRegion": "[경기] 경기도 군포시",
       "detailCheckedAt": "2026-11-30T01:01:47.796632+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "501045",
@@ -103070,7 +103453,7 @@
       "areaName": "경기",
       "place": "플러스의료재단 단원병원",
       "reqCnt": "0",
-      "partCnt": "16",
+      "partCnt": "17",
       "regDate": "2026-01-14",
       "actTypeName": "기타(시설봉사)",
       "termType": "1",
@@ -103089,7 +103472,8 @@
       "detailRegion": "[경기] 경기도 안산시 단원구",
       "detailCheckedAt": "2026-11-30T01:02:04.590760+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "501756",
@@ -103523,9 +103907,9 @@
       "description": "[영통종합사회복지관] 반달식당 봉사자 모집\n■ 모집 대상 : 20세 이상 봉사자\n■ 활동 일시 : 평일(월~금) 11:30~13:30\n평일(월~금) 10~00~13:00\n■ 활동 내용 : 경로식당 이용 어르신 대상 배식 보조, 잔반처리, 식기세척 등\n*주 1회 활동(비정기, 정기 가능), 시간 조율 가능, 점심식사 제공\n※ 봉사활동에 대한 문의는 아래 번호로 연락 주세요!\n031-201-8317\n- 아래 신청 후 전화주시면 감사하겠습니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 수원시",
       "detailCheckedAt": "2026-11-30T01:02:25.255881+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "486136",
@@ -103958,9 +104342,9 @@
       "description": "한마음 혈액원 <<헌혈카페 광주점>> 자원봉사자를 모집합니다.\n*봉사일정은 헌혈카페에 유선으로 문의해주세요.\n1.주소: 경기도 광주시 중앙로 95-11 성환빌딩 B동 4층(CGV건물 옆/ 식자재 마트 옆)\n2.봉사시간: 협의가능\n- 월, 금요일 : 11:00~20:00\n- 토, 일요일, 공휴일 : 09:00~18:00\n- 점심시간 : 13시~14시\n3.문의전화: 031-764-0522\n4.봉사내용: 헌혈카페 내 헌혈자 안내, 내부정리, 피켓 캠페인\n* 안녕하세요 경기 광주에 있는 헌혈카페 광주점에서 자원봉사자를 모집합니다.\n- 하시는 일은 헌혈자 안내, 내부 정리 정돈, 간단한 청소 및 피켓 캠페인 입니다.\n- 운영시간안에는 항상 가능하구요 관심 있으신 분은 전화 문의 부탁 드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경기] 경기도 광주시",
       "detailCheckedAt": "2026-11-30T01:02:59.612116+09:00",
+      "listingChanged": true,
       "activityMajorCode": "04",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "476126",
@@ -104157,28 +104541,6 @@
       "statusName": "모집중",
       "teenager": "N",
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527152"
-    },
-    {
-      "seq": "527238",
-      "title": "크리스마스 아동공연 프로그램 보조",
-      "centName": "원주아동센터",
-      "reqName": "원주아동센터",
-      "centCode": "05000334",
-      "reqCode": "05000001",
-      "areaName": "강원",
-      "place": "상지대학교 본관 5층 강당",
-      "reqCnt": "4",
-      "partCnt": "3",
-      "regDate": "2026-12-15",
-      "actTypeName": "각종행사보조(캠페인,바자회 등)",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527238",
-      "activityMajorCode": "01",
-      "activityMajorSource": "mapping"
     },
     {
       "seq": "524627",
@@ -107810,6 +108172,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527377",
+      "title": "[아산시가족센터] 둔포분원 성인한국어 교육 가능 봉사자 모집",
+      "centName": "아산시가족센터",
+      "reqName": "아산시가족센터",
+      "centCode": "13000180",
+      "reqCode": "13000001",
+      "areaName": "충남",
+      "place": "아산시가족센터(둔포분원)",
+      "reqCnt": "1",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "교육지원",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527377",
+      "activityMajorCode": "03",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527253",
       "title": "[아산시가족센터 신창분원] 다문화 및 외국인 성인 한국어 기초반 한국어 강사 봉사자 모집",
       "centName": "아산시가족센터",
@@ -107841,7 +108225,7 @@
       "areaName": "충남",
       "place": "각부서 및 진료지원",
       "reqCnt": "40",
-      "partCnt": "8",
+      "partCnt": "10",
       "regDate": "2026-12-07",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -107946,6 +108330,26 @@
       "detailCheckedAt": "2026-12-05T03:19:42.804211+09:00",
       "activityMajorCode": "01",
       "activityMajorSource": "official"
+    },
+    {
+      "seq": "527396",
+      "title": "요양원 이미용봉사",
+      "centName": "금산무지개요양원",
+      "reqName": "금산무지개요양원",
+      "centCode": "12000707",
+      "reqCode": "12000001",
+      "areaName": "충남",
+      "place": "금산무지개요양원",
+      "reqCnt": "4",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "생활지원(식사,목욕,세탁,간병,이미용 등)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527396"
     },
     {
       "seq": "526779",
@@ -108157,9 +108561,9 @@
       "description": "[신청 방법]\n1. VMS를 통한 자원봉사 신청\n2. 담당자 확인 후, VMS에 등록된 연락처로 오픈채팅방 링크 발송\n3. 오픈채팅방 입장 (신원 확인을 위해 반드시 실명으로 입장 부탁드립니다)\n4. 담당자와 활동 가능 일정 조율 후 최종 확정\n5. 문자가 오지 않을 경우, 직접 접속 https://open.kakao.com/o/szcmHBIi or 카카오톡 오픈채팅방 '2026년 천안어린이꿈누리터 9~12월 자원봉사자'\n[활동 유의 사항]\n결격 사유 조회: 본 기관은 아동 사회복지시설로서 관련 법령에 따라 봉사 시작 전 성범죄, 아동학대, 장애인학대 범죄 이력을 확인합니다. 관련 이력이 없는 분만 지원해 주시기 바랍니다.\n[문의]\n천안어린이꿈누리터 자원봉사자 담당: 070-7796-9187\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[충남] 충청남도 천안시",
       "detailCheckedAt": "2026-11-30T01:06:04.515421+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526572",
@@ -108640,7 +109044,7 @@
       "areaName": "충남",
       "place": "다함장애인자립생활센터",
       "reqCnt": "3",
-      "partCnt": "2",
+      "partCnt": "3",
       "regDate": "2026-12-14",
       "actTypeName": "기타봉사",
       "termType": "2",
@@ -108826,7 +109230,7 @@
       "areaName": "충남",
       "place": "아산시다함께돌봄센터6호점",
       "reqCnt": "10",
-      "partCnt": "16",
+      "partCnt": "17",
       "regDate": "2025-06-11",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "2",
@@ -108996,38 +109400,6 @@
       "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=526787",
       "activityMajorCode": "01",
       "activityMajorSource": "mapping"
-    },
-    {
-      "seq": "526567",
-      "title": "[아산시동부노인복지관] 노인일자리 참여자 접수 자원봉사자 모집",
-      "centName": "아산시동부노인복지관",
-      "reqName": "아산시동부노인복지관",
-      "centCode": "15000412",
-      "reqCode": "15000001",
-      "areaName": "충남",
-      "place": "아산시동부노인복지관",
-      "reqCnt": "5",
-      "partCnt": "4",
-      "regDate": "2026-12-03",
-      "actTypeName": "업무보조",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=526567",
-      "activityPeriodRaw": "2026-12-07 ~ 2026-12-18",
-      "activityStart": "2026-12-07",
-      "activityEnd": "2026-12-18",
-      "recruitmentPeriodRaw": "2026-12-03 ~ 2026-12-18",
-      "recruitmentStart": "2026-12-03",
-      "recruitmentEnd": "2026-12-18",
-      "description": "<노인일자리 참여자 접수 자원봉사자 모집>\n1. 기간: 2026. 12. 7.(월) ~ 12. 18.(금) 09:00~17:00\n2. 장소: 아산시동부노인복지관\n3. 내용: 2027년도 노인일자리 접수 업무보조\n기간 내 활동 가능한 날짜가 있는 경우 편하게 신청해주세요~\n신청해주시면 유선으로 연락드려 일정 조율합니다~!\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
-      "detailRegion": "[충남] 충청남도 아산시",
-      "detailCheckedAt": "2026-12-05T03:19:59.162003+09:00",
-      "listingChanged": true,
-      "activityMajorCode": "01",
-      "activityMajorSource": "official"
     },
     {
       "seq": "526332",
@@ -110219,9 +110591,9 @@
       "description": "사업내용\n정서적 안정및 정서 여가 선용을 위한 미술·음악 프로그램 활동보조 또는 예술인으로서 활동이 가능한자\n1. 시간 - 14:00~ 16:00\n2. 장소 - 생명나무요양원 2층\n3. 요일 - 월 화 목 금 토 일\n(상담가능)\n자원봉사자의 역활\n미술 및 음악 활동보조, 프로그램 진행 도우미 정서적 말벗 또는 예술인으로서 활동하며 공연또는 그림을 그릴 사람을 자원봉사자로 모십니다.\n어르신의 정서적인 문화생화을 위해 보조 하실 분들 또는 어르신과 같이 문화생활을 함께 하실 분을 많은 참여 부탁 드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[충남] 충청남도 예산군",
       "detailCheckedAt": "2026-11-30T01:07:35.738885+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "518934",
@@ -111628,37 +112000,6 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "506493",
-      "title": "공주시정신건강복지센터 <우리동네 생명지킴이> 자원봉사자 모집",
-      "centName": "공주시정신건강복지센터",
-      "reqName": "공주시정신건강복지센터",
-      "centCode": "07000641",
-      "reqCode": "16000001",
-      "areaName": "충남",
-      "place": "공주대 및 교대 일대, 신관, 유",
-      "reqCnt": "10",
-      "partCnt": "17",
-      "regDate": "2026-03-13",
-      "actTypeName": "기타봉사",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=506493",
-      "activityPeriodRaw": "2026-04-01 ~ 2026-12-31",
-      "activityStart": "2026-04-01",
-      "activityEnd": "2026-12-31",
-      "recruitmentPeriodRaw": "2026-03-06 ~ 2026-05-19",
-      "recruitmentStart": "2026-03-06",
-      "recruitmentEnd": "2026-05-19",
-      "description": "안녕하세요. 공주시정신건강복지센터에서 2026 우리동네 생명지킴이 봉사자 모집합니다!\n우리 동네를 산책하며 자살예방구조물을 점검하고 건강도 챙기는 일석이조의 봉사활동입니다!\n여러분의 많은 참여를 부탁드립니다. 자세한 내용은 모집공고를 참고하세요!!\n1. 활동일시\n- 2026년 4월 중 ~ 12월 말까지\n(봉사인정시간 3~4시간 부여, 일정 조율 가능)\n2. 활동장소\n- 공주대학교 및 신관동 일대, 공주교대일대, 유구일대\n(각 코스별로 인원 선발 예정)\n3. 모집인원\n- 10명\n4. 활동내용\n- 자살예방구조물(LED안내판, 키오스크, 로고라이트) 점검\n5. 모집기간\n- 2026. 4. 6.(월) 18:00까지 vms 또는 전화 신청\n6. 문의\n- 생명존중 2팀 김한샘(041-855-1091)\n7. 첨부\n- 자원봉사 모집 안내문\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
-      "detailRegion": "[충남] 충청남도 공주시",
-      "detailCheckedAt": "2026-11-30T01:08:48.723316+09:00",
-      "activityMajorCode": "99",
-      "activityMajorSource": "official"
-    },
-    {
       "seq": "506358",
       "title": "[천안시성정종합사회복지관] 제2기 가치이룸단 단원 모집",
       "centName": "천안시성정종합사회복지관",
@@ -111936,9 +112277,9 @@
       "description": "아름다운가게 천안두정점에서 월~토 중 주1회, 4시간씩. 최소 20시간 이상 봉사하실 분 모집합니다.\n아름다운가게는 시민들로부터 기부받은 물품을 정리하고 판매하여, 그 수익금으로 이웃을 돕는 재사용나눔가게이며 사회적기업이자 비영리공익법인입니다.\n아름다운가게 천안두정점은 부성초등학교 인근에 위치해 있으며, 공휴일을 제외한 월~토까지 운영합니다.\n꾸준하게 의미있는 일에 참여할 정기봉사자를 모집하며, 주1회씩 최소 20시간 이상 참여가 가능한 자원봉사자를 모집합니다.\n1. 봉사일자 : 월~토 중에서 주 1회, 4시간. (20시간 이상 자원봉사 가능한 분 수시모집)\n2. 봉사시간 : 월~토 중 주 1회, 오전(10시-14시) / 오후(14시-18시) 매니저와 협의하여 배치\n3. 봉사장소 : 아름다운가게 천안두정점\n4. 봉사내용 : 매장에서 기부물품 접수, 매장청소 및 정리정돈, 매장운영관리 지원 등.\n5. 주소 : 충남 천안시 서북구 부성4길 34, 1층\n6. 문의 : 041-552-0095 천안두정점\n**VMS에 자원봉사 신청해주시고, 매장으로 ★꼭꼭!!!!!!★ 전화부탁드립니다!\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[충남] 충청남도 천안시",
       "detailCheckedAt": "2026-11-30T01:09:03.742665+09:00",
+      "listingChanged": true,
       "activityMajorCode": "04",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "505126",
@@ -112093,9 +112434,9 @@
       "description": "1. 봉사일자 : 2026-01-29~2026-12-31\n2. 봉사장소 : 은솔노인주간보호센터\n3. 봉사내용 : 은솔노인주간보호센터 자원봉사활동\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[충남] 충청남도 천안시",
       "detailCheckedAt": "2026-11-30T01:09:11.928177+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "503093",
@@ -112963,7 +113304,7 @@
       "areaName": "전북",
       "place": "전주시 완산구 홍산남로 11-8",
       "reqCnt": "20",
-      "partCnt": "3",
+      "partCnt": "5",
       "regDate": "2026-11-16",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -114623,9 +114964,9 @@
       "description": "※ 봉사활동을 희망하시는 분은 아래 내용을 확인바랍니다.\n◎ 봉사신청방법 및 유의사항 안내(공통)\n- 승인: 활동 실적이 있는, 봉사활동을 완료한 사람에게 해당됩니다.\n- 신청 확인 후 2-3일 내에 연락을 드리고 있습니다. 연락을 받지 않거나 연락이 없으면 활동 의사 없음으로 간주하여 활동취소, 반려처리됩니다. (문자x)\n- 일반적으로 기관과의 활동일정 조율 후 활동이 가능하니 꼭 연락 받아주십시오.\n- 활동에 적합하지 않거나 불편을 줄 수 있는 차림새(노출, 치마, 슬리퍼(크록스 등), 과도한 악세사리 착용 등)는 자제 바랍니다.\n- 신청 당일이나 연락 당일의 봉사는 어려울 수 있으니 최소 2-3일 여유를 두고 신청해 주십시오.\n- 활동 중 핸드폰 사용은 자제바랍니다.\n-고등학생부터 활동이 가능합니다. (초,중등생 불가)\n◎ 기관 봉사활동 안내\n1. 유형 및 가능한 시간\n1) 유형\n③ 시설활동, 하루 1~2시간 : 관 내외 청소, 환경 정리 등\n2) 가능한 요일과 시간\n토 10:30-12:00 (공휴일 제외)\n* 날씨나 기관 상황에 따라 활동이 불가할 수 있으니 반드시 문의 바랍니다.\n2. 상담 가능 시간 (공휴일 제외)\n전화 상담: 10:20-18:40\nT. 063-242-2291\n카카오톡 오픈채팅방 운영 중! 09:40-20:00\n\"반석지역아동센터 봉사활동\" 검색, 간단 문의 가능\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전북] 전북특별자치도 전주시",
       "detailCheckedAt": "2026-11-30T01:11:09.431985+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "499126",
@@ -115109,6 +115450,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527375",
+      "title": "동오요양원에서 함께 하실 봉사자 모집합니다",
+      "centName": "의료법인 동오의료재단 동오요양원",
+      "reqName": "동오요양원",
+      "centCode": "18000222",
+      "reqCode": "22000001",
+      "areaName": "경북",
+      "place": "기관 실내 및 외부",
+      "reqCnt": "30",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "기타(시설봉사)",
+      "termType": "2",
+      "termTypeName": "비정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527375",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527357",
       "title": "안동유리요양원 시설 봉사",
       "centName": "안동유리요양원",
@@ -115506,9 +115869,9 @@
       "description": "칠곡군 내 저소득층 일자리 제공 및 친환경 다회용기 사용 확대를 위해 운영되는 칠곡지역자활센터 에코워싱럭키칠곡사업단을 도와주실 자원봉사자를 모집합니다.\n1. 봉사일시 : 2026-11-25~2026-12-31 / 월요일~금요일 14~18시 (사전 연락을 통해 원하는 일자만 선택 가능)\n2. 봉사장소 : 칠곡지역자활센터 에코워싱럭키칠곡사업단(경상북도 칠곡군 왜관읍 구상길 69-21)\n3. 봉사내용 : 다회용기 분류, 세척, 소독, 포장, 수거 작업 등 업무 보조\n4. 비고 : 봉사시간(4시간) 등록\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경북] 경상북도 칠곡군",
       "detailCheckedAt": "2026-11-30T01:11:44.070733+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525736",
@@ -115910,9 +116273,9 @@
       "description": "간호학과 대학생 환자 케어 지원 자원봉사자 모집\n간호 현장을 직접 경험하며 소중한 나눔을 실천할 간호학과 자원봉사자를 모집합니다!\n모집 대상: 간호학과 재학생 (휴학생 가능)\n모집 인원: O명 (상시 모집)\n봉사 요일: 월요일 ~ 금요일 (주말 제외)\n봉사 시간: 10:00 ~ 16:00 (12:00 ~ 13:00 식사시간)\n<주요 활동 내용>\n환자 식사 수발: 섭식 지원, 식사 보조 및 식사 후 정리\n환자 이동 돕기: 병동 내 이동\n병동 환경 정비: 환자 생활 공간 및 병동 내 청결·안전 환경 유지 지원\n점심 식사 본원에서 제공해 드려요^.^\n예비 간호사로서 병원 임상 환경 및 환자 케어 현장 실무 체험하고 싶으신 선생님들~ 많은 신청 부탁드립니다!\n담당자 문의 : 사회복지사 이화정 010 - 5892 - 1002\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경북] 경상북도 구미시",
       "detailCheckedAt": "2026-11-30T01:12:01.830725+09:00",
+      "listingChanged": true,
       "activityMajorCode": "03",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "523501",
@@ -119034,7 +119397,7 @@
       "areaName": "경남",
       "place": "진주시가좌 다함께돌봄센터",
       "reqCnt": "5",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-07",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "2",
@@ -119463,6 +119826,28 @@
       "activityMajorSource": "official"
     },
     {
+      "seq": "527390",
+      "title": "아동 학습지도",
+      "centName": "샛별지역아동센터",
+      "reqName": "샛별지역아동센터-아동 지도",
+      "centCode": "11000131",
+      "reqCode": "11000001",
+      "areaName": "경남",
+      "place": "샛별지역아동센터 교육실",
+      "reqCnt": "4",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "교육지원(학습지도 등)",
+      "termType": "1",
+      "termTypeName": "정기",
+      "status": "1",
+      "statusName": "모집중",
+      "teenager": "N",
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527390",
+      "activityMajorCode": "01",
+      "activityMajorSource": "mapping"
+    },
+    {
       "seq": "527048",
       "title": "<진주YMCA 청소년 오케스트라 정기연주회> 안전관리 및 진행보조",
       "centName": "진주YMCA",
@@ -119472,7 +119857,7 @@
       "areaName": "경남",
       "place": "진주LH본사 대강당",
       "reqCnt": "10",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-12-10",
       "actTypeName": "예술,문화향상 등",
       "termType": "2",
@@ -119596,9 +119981,9 @@
       "description": "1. 봉사일자 : 2026.12.26\n2. 봉사장소 : 김해시장애인부모회, 은성제과제빵학원\n3. 봉사내용 : 토요프로그램 봉사자모집\n4. 봉사시간 : 09:00~13:00\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 김해시",
       "detailCheckedAt": "2026-11-30T01:14:28.025551+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526613",
@@ -119674,7 +120059,7 @@
       "areaName": "경남",
       "place": "진주평거햇살마을어린이집",
       "reqCnt": "6",
-      "partCnt": "2",
+      "partCnt": "4",
       "regDate": "2026-12-14",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -119727,7 +120112,7 @@
       "areaName": "경남",
       "place": "마산합포노인종합복지관",
       "reqCnt": "999",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-15",
       "actTypeName": "각종행사보조(캠페인,바자회 등)",
       "termType": "2",
@@ -119878,7 +120263,7 @@
       "areaName": "경남",
       "place": "창원종합사회복지관",
       "reqCnt": "4",
-      "partCnt": "0",
+      "partCnt": "2",
       "regDate": "2026-12-16",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -119900,7 +120285,7 @@
       "areaName": "경남",
       "place": "창원한마음병원",
       "reqCnt": "1",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-12-16",
       "actTypeName": "업무보조",
       "termType": "2",
@@ -119940,9 +120325,9 @@
       "description": "안녕하세요. 꿈과 사랑으로 희망을 전하는 경남종합사회복지관입니다!\n김장행사를 12월 18일(금) 10시부터 진행예정입니다.\n지역 내 저소득가정에 김치를 지원하기 위한 김장행사에 많은 관심과 참여바랍니다.\n1. 일시 : 2026. 12. 18.(목) 10:00 - 13:00 (오전 : 김장김치 제작 및 포장), 14:00 - 18:00 (오후 : 김장김치 전달)\n2. 내용\n- 오전 : 10:00 - 13:00, 김장김치 제작 및 포장\n- 오후 : 14:00 - 18:00, 김장김치 전달\n3. 대상 : 창원시민 누구나\n4. 인원 : 50명\n5. 문의 : 경남종합사회복지관 김창현 팀장\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 창원시",
       "detailCheckedAt": "2026-12-05T03:20:26.017935+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "526861",
@@ -120093,7 +120478,7 @@
       "areaName": "경남",
       "place": "마음길발달장애인주간보호센터",
       "reqCnt": "30",
-      "partCnt": "1",
+      "partCnt": "2",
       "regDate": "2026-12-02",
       "actTypeName": "기타(시설봉사)",
       "termType": "2",
@@ -120174,9 +120559,9 @@
       "description": "[의창노인종합복지관] 의료상담실 보조 봉사자 모집\n1. 봉사일자 : 2026-11-30~(매주 월, 화) / 봉사기간: 협의가능(장기적으로 봉사 가능하신분)\n2. 봉사시간 : 매주 월, 화 오전(09:30 ~11:30)\n3. 봉사장소 : 의창노인복지관 의료상담실\n4. 봉사내용 : 의창노인복지관 의료상담실 업무보조 봉사자 모집 (단순보조, 어렵지 않습니다)\n5. 문의사항 : 055)714-9142 박세진 사회복지사 (신청후 전화주세요)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 창원시",
       "detailCheckedAt": "2026-11-30T01:14:59.501576+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "525585",
@@ -121209,9 +121594,9 @@
       "description": "[마산의료원] 건강증진센터(문진표 작성 및 이동 경로 안내) 자원봉사자 모집\n안녕하세요. 마산의료원 공공의료지원팀에서 건강증진센터(문진표 작성 안내 및 이동 경로 안내) 자원봉사자를 아래와 같이 모집합니다.\n1. 활동 시간: 평일(공휴일, 주말 제외) 오전(8시 30분 ~ 12시 30분)\n2. 활동 장소: 마산의료원 1층 건강증진센터\n3. 활동 내용: 건강검진 대상자 문진표 작성 및 이동 경로 안내\n4. 기 타: VMS 실적 입력 및 주차권 제공 등\n5. 문 의: 공공의료지원팀 자원봉사자 담당자(T. 055-249-1618)\n* 주 1회 이상(월.화.수.목), 최소한 2개월 이상 지속적으로 활동할 수 있는 분 신청부탁드립니다. 상담을 통해 협의 후 배치부서 상황 등에 따라 자원봉사활동 시작일이 정해질 예정입니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 창원시",
       "detailCheckedAt": "2026-11-30T01:15:34.034077+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "524306",
@@ -121806,37 +122191,6 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "521067",
-      "title": "거창군 삶의 쉼터 청년 자원봉사단 &#39;이온봉사단&#39; 모집",
-      "centName": "거창군삶의쉼터",
-      "reqName": "거창군삶의쉼터",
-      "centCode": "09001127",
-      "reqCode": "09000001",
-      "areaName": "경남",
-      "place": "거창군 삶의 쉼터 관내",
-      "reqCnt": "5",
-      "partCnt": "0",
-      "regDate": "2026-09-22",
-      "actTypeName": "기타(시설봉사)",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=521067",
-      "activityPeriodRaw": "2026-09-22 ~ 2026-12-31",
-      "activityStart": "2026-09-22",
-      "activityEnd": "2026-12-31",
-      "recruitmentPeriodRaw": "2026-09-22 ~ 2026-10-31",
-      "recruitmentStart": "2026-09-22",
-      "recruitmentEnd": "2026-10-31",
-      "description": "거창군 삶의 쉼터 청년 자원봉사단 '이온봉사단' 모집\n거창군 삶의 쉼터에서 청년 자원봉사단 '이온봉사단'을 모집합니다!\n이온봉사단이란 '이웃과 함께 온기를 나누는 청년 자원봉사단'을 의미하며,\n쉼터와 관내·외 지역주민을 위해 활력있는 봉사문화를 조성하고자 새롭게 만들어졌는데요!\n봉사를 하고 싶은데 어떤 기관에서 어떤 활동을 해야할지 막막했다면,\n꾸준히 자원봉사를 할 수 있는 곳이 필요했다면,\n나의 미래를 위해 외부활동을 할 수 있는 곳을 찾는다면,\n모~두 '이온봉사단'으로 이리 온나~!!\n청년 및 대학생 여러분들의 많은 관심과 신청 부탁드립니다!\n- 대상: 청년 및 대학생 누구나(월 1회 이상 봉사활동이 가능한 자)\n- 모집기간: 2026. 9. 22.(화)~10. 5.(월)\n- 활동기간: 2026. 10. ~ 12.\n- 신청방법: 네이버폼 작성(https://naver.me/5o0HBIef) / VMS를 통한 봉사 신청\n※ 이온봉사단의 최소 인원이 모이면 10월 중으로 오리엔테이션이 실시될 예정이오니 참고 바랍니다.(개별 연락 예정)\n※ 봉사활동은 일정 협의 후 진행됩니다.\n문의: 055-949-0712(자원봉사 담당자)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
-      "detailRegion": "[경남] 경상남도 거창군",
-      "detailCheckedAt": "2026-11-30T01:16:13.155792+09:00",
-      "activityMajorCode": "01",
-      "activityMajorSource": "official"
-    },
-    {
       "seq": "516049",
       "title": "노산교방 지역아동센터 아동돌봄 및 차량 봉사자 모집",
       "centName": "노산교방지역아동센터",
@@ -121957,9 +122311,9 @@
       "description": "마산회원노인종합복지관에서 매주 1회 어르신들 한글문해교실을 진행해줄 강사(자원봉사자)를 모집합니다.\n활동은 9월부터 실시하며 매주 목요일 오전 10시~11시 (1시간) 진행됩니다.\n모집대상: 최소 4개월(9~12월) 이상 정기 활동이 가능하신 분\n활동내용: 어르신 20명 내외 한글 읽기, 쓰기 학습 지원 (한글 입문자)\n활동시간: 매주 목요일 10:00 ~ 11:00\n봉사인정시간: 주 1회 1시간\n활동장소: 마산회원노인종합복지관 4층 강의실2 (창원시 마산회원구 삼호로 227)\n문의: 마산회원노인종합복지관 ☎ 055-713-6890\n어르신들이 배움의 즐거움을 느끼고, 일상생활에서 자신감을 가질 수 있도록 함께하는 의미 있는 봉사활동입니다. 많은 관심과 신청 부탁드리겠습니다\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 창원시",
       "detailCheckedAt": "2026-11-30T01:16:20.052589+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "519457",
@@ -122455,9 +122809,9 @@
       "description": "-일정: 주 1회 이상\n-활동요일 및 시간대\n1) 월요일 오전\n2) 화요일\n3) 금요일\n-시간: 회당 2시간 내외\n-내용: 전화 상담을 통한 클라이언트 안부 확인 및 정서지원\n-대상: 65세 이상 어르신\n-인원: 5명\n-문의: 경남종합사회복지관 김희연 사회복지사(T.055-298-8600)\n-우대: 1년 이상 장기 활동 가능 봉사자, 전화상담 자원봉사 경험자\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 창원시",
       "detailCheckedAt": "2026-11-30T01:16:44.984249+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "517640",
@@ -122892,9 +123246,9 @@
       "description": "1. 봉사일자 : 2026-07-16~2026-12-31\n2. 봉사장소 : 더꿈 발달장애인 주간활동 센터\n3. 봉사내용 : 더꿈 발달장애인 주간활동서비스 프로그램 진행 자원봉사자 모집\n4. 봉사활동 시간\n- 평일 오전 10시~ 오후 2시\n- 요일 협의 가능\n5. 활동 내용\n- 미술 및 만들기 활동 진행\n- 원예활동\n- 보드게임 및 인지 사회성 프로그램 진행\n- 음악, 체육, 레크레이션 등 재능기부 프로그램 진행\n- 일상생활 및 자립생활 프로그램 진행\n- 이용자와 함께하는 다양한 체험 및 여가활동 운영\n[이런 분을 환영합니다.]\n- 발달장애인과 함께하는 것을 좋아하시는 분\n- 자신의 재능을 나누고 싶으신 분\n- 사회복지, 특수교육, 작업치료, 언어치료, 심리, 예체능 등 관련 전공자\n- 프로그램을 직접 기획하거나 진행해보고 싶은 분\n* 활동 요일 및 내용은 봉사자와 협의후 진행됩니다.\n*문의: 055-342-7666\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 김해시",
       "detailCheckedAt": "2026-11-30T01:17:06.926998+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "515935",
@@ -125133,9 +125487,9 @@
       "description": "1. 봉사일자 : 2026-02-23~2026-12-31\n2. 봉사장소 : 동행요양원 '프로그램실'\n3. 봉사내용 : 노래 자원봉사자를 모집합니다.(진주시 이현동)\n4. 혜택: VMS 자원봉사 활동시간 인증\n요양원 어르신을 대상으로 노래로 자원봉사하실 분을 모집합니다.\n노래방 기계와 마이크 두개 구비되어 있습니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 진주시",
       "detailCheckedAt": "2026-11-30T01:18:56.764292+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "477664",
@@ -125165,9 +125519,9 @@
       "description": "[진주시장애인종합사회복지관] 밑반찬지원서비스 자원봉사자 모집\n진주시장애인종합복지관은 진주시 관내 장애인들에게 전인적 재활서비스를 제공하기 위해 자원봉사자를 모집하오니, 많은 신청 바랍니다.\n1. 모집분야: 밑반찬지원서비스\n2. 활동기간: 연중\n3. 모집대상: 차량 소유자이면서 1년이상 봉사가 가능한 사람\n4. 활동내용: 밑반찬 배분(인당 6~7집 배분 예정)\n5. 활동장소: 진주전역\n* 신청문의 : 진주시장애인종합복지관 밑반찬 서비스 담당 070-5223-1471\n* 신청방법 : 전화접수 / 사이트를 통한 신청 접수는 확인이 늦어지니, 전화부탁드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 진주시",
       "detailCheckedAt": "2026-11-30T01:18:58.158496+09:00",
+      "listingChanged": true,
       "activityMajorCode": "02",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "504571",
@@ -126154,9 +126508,9 @@
       "description": "재활병원내 어르신들의 정서지원 봉사입니다.\n어르신들을 공경하고 봉사정신이 있으신분 환영합니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[경남] 경상남도 김해시",
       "detailCheckedAt": "2026-11-30T01:19:42.629320+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "505052",
@@ -126875,7 +127229,7 @@
     },
     {
       "seq": "527226",
-      "title": "틈새돌봄 &#39;한 뼘 더, 성장교실&#39; 겨울방학 자원봉사자 모집",
+      "title": "[우리복지관] 틈새돌봄 &#39;한 뼘 더, 성장교실&#39; 겨울방학 자원봉사자 모집",
       "centName": "우리복지관",
       "reqName": "우리복지관",
       "centCode": "23000422",
@@ -126959,7 +127313,7 @@
       "areaName": "제주",
       "place": "우리야아동청소년정신건강지원시설 ",
       "reqCnt": "1",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-16",
       "actTypeName": "교육지원(학습지원 등)",
       "termType": "2",
@@ -128314,28 +128668,6 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "527367",
-      "title": "[시민종합사회복지관]  주민조직을 모집합니다!",
-      "centName": "시민종합사회복지관",
-      "reqName": "시민종합사회복지관",
-      "centCode": "02002233",
-      "reqCode": "02000002",
-      "areaName": "전남광주",
-      "place": "복지관 및 대상자 가정",
-      "reqCnt": "8",
-      "partCnt": "0",
-      "regDate": "2026-12-17",
-      "actTypeName": "정서지원(말벗,안부전화,상담 등)",
-      "termType": "2",
-      "termTypeName": "비정기",
-      "status": "1",
-      "statusName": "모집중",
-      "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527367",
-      "activityMajorCode": "01",
-      "activityMajorSource": "mapping"
-    },
-    {
       "seq": "526985",
       "title": "어르신 이미용봉사 모집",
       "centName": "사단법인 오르미가",
@@ -128512,9 +128844,9 @@
       "description": "1. 봉사일자 : 2027.01.05.~2027.12.30.\n매주 평일 오전 10시~13시 OR 오후3시~오후6시 두 가지 중 선택 가능 / 요일 및 주중 횟수 조정가능함.\n매주 토요일 오후2시~오후5시\n1년간 정기활동 봉사자만 신청바랍니다.\n2. 봉사장소 : 문화의숲도서관\n3. 봉사내용 : 문화의숲도서관 평일 정기 자원봉사자\n4. 사전 담당자와 협의 후 신청서 작성 → 일정 조율 → 봉사활동 시작(하루 3시간이상 활동시에만 교통비 지급예정)\n5. 신청 후 도서관으로 연락 후 협의 요망 ☎ 062) 654-4306 / \"2027년 정기자원봉사자 신청 관련하여 문의드립니다. \" 라고 문의바람.\n※ 통화가능 시간 안내 : 평일 월~금 9시~18시 사이 / 매월 첫째주 셋째주 월요일 및 국가공휴일은 불가함. (정기휴관일)\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 서구",
       "detailCheckedAt": "2026-12-05T03:20:45.873123+09:00",
+      "listingChanged": true,
       "activityMajorCode": "99",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "527185",
@@ -128959,36 +129291,26 @@
       "activityMajorSource": "official"
     },
     {
-      "seq": "526677",
-      "title": "장애인일자리 면접  진행보조",
-      "centName": "영암군 시각장애인 플러스지원센터",
-      "reqName": "한국시각장애인연합회영암지회",
-      "centCode": "26000111",
-      "reqCode": "26000001",
+      "seq": "527367",
+      "title": "[시민종합사회복지관]  주민조직을 모집합니다!",
+      "centName": "시민종합사회복지관",
+      "reqName": "시민종합사회복지관",
+      "centCode": "02002233",
+      "reqCode": "02000002",
       "areaName": "전남광주",
-      "place": "1층 면접실",
-      "reqCnt": "2",
-      "partCnt": "2",
-      "regDate": "2026-12-04",
-      "actTypeName": "기타(시설봉사)",
+      "place": "복지관 및 대상자 가정",
+      "reqCnt": "8",
+      "partCnt": "0",
+      "regDate": "2026-12-17",
+      "actTypeName": "정서지원(말벗,안부전화,상담 등)",
       "termType": "2",
       "termTypeName": "비정기",
       "status": "1",
       "statusName": "모집중",
       "teenager": "N",
-      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=526677",
-      "activityPeriodRaw": "2026-12-17 ~ 2026-12-17",
-      "activityStart": "2026-12-17",
-      "activityEnd": "2026-12-17",
-      "recruitmentPeriodRaw": "2026-11-16 ~ 2026-11-24",
-      "recruitmentStart": "2026-11-16",
-      "recruitmentEnd": "2026-11-24",
-      "description": "사)한국시각장애인연합회전남지부 영암지회에서는 장애일일자리 면접를 진행함에 있어 함께 대기및 면접장소 안내할 봉사자를 모집합니다.\n● 일 시: 2026년 12월 17일 목요일 13:00~16:00 (3시간)\n● 모집인원: 2명\n● 활동내용: 영암지역 장애인일자리 면접자 보조 및 안내\n● 장 소: 사)한국시각장애인연합회전남지부 영암지회 1층 면접 사무실\n● 기타사항: VMS자원봉사시간 등록\n● 문 의: 061-471-7942 (담당자: 정선희사무국장)\n많은 관심과 참여 부탁드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
-      "detailRegion": "[전남광주] 전남광주통합특별시 영암군",
-      "detailCheckedAt": "2026-12-05T03:20:49.316608+09:00",
-      "listingChanged": true,
+      "url": "https://www.vms.or.kr/partspace/recruitView.do?seq=527367",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "mapping"
     },
     {
       "seq": "527261",
@@ -129475,7 +129797,7 @@
       "areaName": "전남광주",
       "place": "다함께 돌봄센터 아이누리",
       "reqCnt": "10",
-      "partCnt": "0",
+      "partCnt": "1",
       "regDate": "2026-12-02",
       "actTypeName": "교육지원(학습지도 등)",
       "termType": "2",
@@ -129494,7 +129816,8 @@
       "detailRegion": "[전남광주] 전남광주통합특별시 광산구",
       "detailCheckedAt": "2026-12-05T03:20:59.641375+09:00",
       "activityMajorCode": "01",
-      "activityMajorSource": "official"
+      "activityMajorSource": "official",
+      "listingChanged": true
     },
     {
       "seq": "526514",
@@ -129839,9 +130162,9 @@
       "description": "책임감 있는 만남을 약속하실 분: 아이들에게 '약속을 지키는 어른'이라는 신뢰를 심어줄 수 있도록 정해진 일정을 성실히 지켜주실 분\n자연스러운 대화 속에서 삶의 지혜를 나누는 시간을 소중히 여기는 분\n학창 시절의 경험을 토대로 아이들에게 실질적인 조언과 따뜻한 격려를 건네고 싶으신 분\n특별한 기술보다는 '함께하는 시간' 그 자체의 가치를 믿으시는 분\n정서적으로 안정되어 있고, 아이들에게 인내심을 가지고 다가갈 수 있는 분\n\"공부 위주가 아닌, 아이들의 마음을 읽어주고 함께 성장하는 '정서적 멘토링'입니다\"\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 서구",
       "detailCheckedAt": "2026-11-30T01:21:58.427486+09:00",
+      "listingChanged": true,
       "activityMajorCode": "04",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "513254",
@@ -130207,9 +130530,9 @@
       "description": "어르신 동행매니저 자원봉사자를 모집합니다!\n혼자 외출하기 어려운 어르신들의 든든한 동행이 되어주세요.\n？？ 활동내용\n병원 진료 및 외래 동행\n산책 및 외부 활동 지원\n말벗 및 정서 지원\n일상생활 동행 서비스\n？？ 모집대상\n어르신과 소통하기를 좋아하는 분\n책임감 있게 활동 가능한 성인\n자원봉사에 관심 있는 누구나\n？？ 활동혜택\n자원봉사 시간 인정\n？？ 자격요건\n자차소지자\n시간 제약 없는분\n운전면허 소지자\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 서구",
       "detailCheckedAt": "2026-11-30T01:22:29.013362+09:00",
+      "listingChanged": true,
       "activityMajorCode": "02",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "524346",
@@ -130741,9 +131064,9 @@
       "description": "○ 중요!!!!!!! : 010-9096-3565 (한연주 담당자) **!!☆★ 봉사 신청 후 꼭 연락해주셔서 봉사 가능 여부 확인해 주시기 바랍니다.(연락 없이 오시면 봉사자 인원 초과로 봉사활동 못하실 때가 많습니다.) ☆★!!**\n○ 봉사일시 : 2026년 01월 01일~ 종료일 / 매주 월~토 /08:00 ~ 17:00 사이 봉사자가 원하는 시작 및 마감 시간-> 담당자와 협의 (☆★!!**최대 8시간**!!☆★)\n○ 중식지원 : ☆★5시간 이상☆★ 봉사활동자 중식 지원\n○ 활동장소 : 용봉택지로46, 3층 주원재활노인복지센터(엘리베이터 탑승시 거울쪽 말고 ☆★문쪽☆★ 3층 버튼 누르고 올라오시면 됩니다.)\n○ 활동내용 : 어르신 유니폼 입혀드리기, 어르신 말벗, 어르신 보행 보조, 어르신 간식 또는 급식 배식(배식된 식판 옮겨드리기), 식판 정리(식사 마치신 어르신 식판 정리), 프로그램 보조, 프로그램 뒷정리, 필요에 따라 환경정리 *프로그램 진행(노래, 악기연주, 춤, 미술 등)\n○ 모집인원 : 평일 2명/ 토요일 4명 이내(인원 채워질 경우 다른 날짜 신청, 봉사활동자가 많을 경우 어르신들께서 정신없어 하셔서 인원 한정했습니다.) // 프로그램 진행할 때 단체에서 봉사할 경우 단체 인원 수 만큼 가능\n○ 중요!!!!!!! : 010-9096-3565 (한연주 담당자) **!!☆★ 봉사 신청 후 꼭 연락해주셔서 봉사 가능 여부 확인해 주시기 바랍니다.(연락 없이 오시면 봉사자 인원 초과로 봉사활동 못하실 때가 많습니다.) ☆★!!**\n○ 봉사불가 : 봉사자님께서 감기나 몸살, 질병이 있을 경우 봉사 불가합니다.\n※ 저희 기관에서는 항상 봉사자의 안전을 위해 노력하고 있습니다.\n※ 활동 중 위험 요소 발견 시 담당자에게 알려주시기 바랍니다.\n※ 항상 저희 기관에 관심 가져주시고, 봉사활동에 참여해주시는 봉사자 분들께 감사드립니다.\n※ 담당자와 사전 협의 하에 시간과 요일 조정 가능합니다.\n※ 봉사 신청 후 담당자에게 문자나 전화로 연락 부탁드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 북구",
       "detailCheckedAt": "2026-11-30T01:23:00.928044+09:00",
+      "listingChanged": true,
       "activityMajorCode": "02",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "523033",
@@ -131022,9 +131345,9 @@
       "description": "<사랑의 식당 자원봉사자 모집>\n1) 기 간 : 2026. 10. 6. (화) ~ 12. 31. (목) / 월 ~ 금 9:00 ~ 12:00\n2) 장 소 : 시영종합사회복지관 1층 사랑의 식당\n3) 활동 내용 :\n- 어르신 식사 배식 및 식사 지원\n- 급식에 필요한 야채 다듬기 등 전처리\n- 어르신 식사 후 식기 및 조리도구 설거지\n- 급식실 정리 및 환경정돈\n4) 모집 대상 : 성인 자원봉사자 누구나\n5) 문 의 : 시영종합사회복지관 062-373-0360\n* vms 신청 후, 꼭 복지관으로 연락 부탁드립니다.\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 서구",
       "detailCheckedAt": "2026-11-30T01:23:13.535415+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "521737",
@@ -131866,9 +132189,9 @@
       "description": "[다시모집중]영어학습지도 봉사자구합니다\n교재는 그래머 멘토스 1-4권 진행, 초4-중1 총3명 낮은 단계부터 시작하고 있습니다\n교육봉사나, vms봉사 다 가능하니, 약속지킬 수 있는 건강한 선생님 지원해주세요~\n대학생선생님 시간 협의되며, 기타 성인선생님 또한 시간 협의 가능 합니다!\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 남구",
       "detailCheckedAt": "2026-11-30T01:23:56.431360+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "517541",
@@ -132304,9 +132627,9 @@
       "description": "초등학생 기초학습지도가 가능한 고졸이상 청장년으로 1일 3시간이상 봉사가능한 사람\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 목포시",
       "detailCheckedAt": "2026-11-30T01:24:18.600387+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "517103",
@@ -134702,9 +135025,9 @@
       "description": "[활동내용]\n1. 아동 학습지도\n2. 시설 봉사: 간단한 청소, 정리 등\n3. 기타 활동\n[기타 사항]\n1. 봉사 관련 문의는 기관 연락처(062-417-4561)로 연락 부탁드립니다.\n2. 봉사 일정 및 시간은 담당자와 협의 후 결정\n자원봉사 선생님들의 많은 연락 부탁드립니다^^\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 광산구",
       "detailCheckedAt": "2026-11-30T01:26:18.596452+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "506418",
@@ -134858,9 +135181,9 @@
       "description": "아동돌봄 기초학습지원 놀이지도\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 무안군",
       "detailCheckedAt": "2026-11-30T01:26:26.929673+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "506017",
@@ -136354,9 +136677,9 @@
       "description": "1.봉사일자 : 2026-01-19 ~ 2026-12-31\n2.봉사장소 : 나주효사랑병원 원내\n3.봉사내용 : 생활지원(식사, 목욕, 세탁, 간병, 이미용) , 여가선용(각종 취미활동) 등\n문의사항은 나주효사랑 사회복지과 T : 061-330-1815 / 담당자 박수웅\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 나주시",
       "detailCheckedAt": "2026-11-30T01:27:42.311997+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "502255",
@@ -136758,9 +137081,9 @@
       "description": "1. 봉사일자 : 2026-01-09~2026-12-31\n2. 봉사장소 : 풀꽃친구지역아동센터 내\n3. 봉사내용 : 학습지도 놀이지도 아동관리 등\n※ 자원봉사활동일지 정보는 신청자와 관리센터만 볼 수 있습니다. (로그인 필요)",
       "detailRegion": "[전남광주] 전남광주통합특별시 남구",
       "detailCheckedAt": "2026-11-30T01:28:00.323439+09:00",
+      "listingChanged": true,
       "activityMajorCode": "01",
-      "activityMajorSource": "official",
-      "listingChanged": true
+      "activityMajorSource": "official"
     },
     {
       "seq": "501633",
